@@ -8,7 +8,10 @@ const nextConfig = {
   },
   async rewrites() {
     return {
-      beforeFiles: [{ source: '/', destination: '/index.html' }],
+      beforeFiles: [
+        { source: '/', destination: '/index.html' },
+        { source: '/id', destination: '/id/index.html' },
+      ],
     }
   },
   async headers() {

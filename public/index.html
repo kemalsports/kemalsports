@@ -8,6 +8,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://kemalsports.com/">
 <link rel="alternate" hreflang="en" href="https://kemalsports.com/">
+<link rel="alternate" hreflang="id" href="https://kemalsports.com/id">
 <link rel="alternate" hreflang="x-default" href="https://kemalsports.com/">
 <meta name="author" content="Kemal Sports">
 <meta name="theme-color" content="#EE7DAC">
@@ -715,10 +716,26 @@
     },
     {
      "@type": "Question",
+     "name": "What's included in a Kemal Sports trip?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Event tickets, return flights from Jakarta, accommodation and a tour leader. Each trip's itinerary above lists exactly what's included and what isn't."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "How do I book a Kemal Sports trip?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Message Avi Tedjo Baskoro, our Wingman, on WhatsApp at +62 819-1818-1840, or tap Book this trip on any trip above. He confirms availability, sends the itinerary and holds your seat. Seats are limited per trip."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does payment work for Kemal Sports trips?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pay in stages. Choose a plan: 80% deposit at booking and 20% before departure; 50% deposit, 25% the following month and 25% before departure; or 30% deposit followed by 20%, 20% and 30% in three instalments. Want a different plan? Talk to us. Your tickets are bought once the deposit is in, and the balance must be paid before departure."
      }
     },
     {
@@ -767,22 +784,6 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Yes. The group departs together from Jakarta, or you can meet the group at the destination if that's easier."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "When are kick-off times confirmed?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "UEFA and Serie A confirm kick-off times closer to matchday. Serie A sets the exact Derby date (14 or 15 Feb). We plan the itinerary around both options."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can I join one trip only, or do Como Week?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Book any single trip, or combine Trips 01 and 02 into Como Week. Message us for combined pricing."
      }
     }
    ]
@@ -856,6 +857,7 @@ section{padding:96px 0;scroll-margin-top:72px}
 .nav .btn{min-height:44px;font-size:17px;padding:0 18px}
 @media (max-width:860px){.nav .wrap{gap:10px 16px;padding-top:10px;padding-bottom:6px}.nav .btn{margin-left:auto}.nav ul{order:3;flex-basis:100%;margin:0;flex-wrap:nowrap;overflow-x:auto;gap:20px;scrollbar-width:none}.nav ul::-webkit-scrollbar{display:none}.nav ul a{display:inline-flex;min-height:40px;align-items:center;white-space:nowrap;font-size:16px}}
 
+.lang{display:inline-flex;border:2px solid var(--ink)}.lang a{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:1px;padding:0 10px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none}.lang a[aria-current]{background:var(--ink);color:#fff}
 /* hero */
 .hero{position:relative;overflow:hidden;padding:72px 0 64px;border-bottom:2.5px solid var(--ink)}
 .hero .bars{position:absolute;right:-60px;top:-40px;bottom:-40px;display:flex;gap:18px;pointer-events:none}
@@ -871,7 +873,7 @@ section{padding:96px 0;scroll-margin-top:72px}
 .hero-side span{color:var(--ink-2);font-size:15px}
 @media (max-width:960px){.hero .wrap{grid-template-columns:1fr}.hero-side{flex-direction:row;flex-wrap:wrap}.hero-side div{flex:1 1 160px;border-bottom:0;border-right:1.5px solid var(--line)}.hero-side div:last-child{border-right:0}}
 @media (max-width:520px){.hero-side div{flex-basis:100%;border-right:0;border-bottom:1.5px solid var(--line)}.hero-side strong{font-size:44px}}
-.hero h1{font-size:clamp(56px,9vw,132px);max-width:12ch;line-height:1.02}
+.hero h1{font-size:clamp(46px,9vw,132px);max-width:12ch;line-height:1.02}
 .hero h1 em{display:inline-block;margin-top:.1em;font-style:italic;background:var(--ink);color:var(--pink);padding:.06em .14em .04em;line-height:1;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .reach{display:flex;gap:28px;flex-wrap:wrap;align-items:baseline;padding-top:8px}
@@ -1010,6 +1012,24 @@ section{padding:96px 0;scroll-margin-top:72px}
 .pillars span{color:var(--ink-2);font-size:16px}
 @media (max-width:900px){.design{grid-template-columns:1fr;gap:24px}.design-head{position:static}}
 @media (max-width:560px){.pillars{grid-template-columns:1fr}.pillars li,.pillars li:nth-child(odd){padding-right:0}}
+.pay{margin-top:88px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px;align-items:start}
+.plans{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.plan{border:2.5px solid var(--ink);padding:0 20px 20px;display:flex;flex-direction:column;gap:6px;background:var(--paper)}
+.plan-tag{align-self:flex-start;margin:0 -20px 10px;padding:6px 20px;width:calc(100% + 40px);background:var(--ink);color:#fff;font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:2px;text-transform:uppercase}
+.plan:nth-child(2) .plan-tag{background:var(--pink);color:var(--ink)}
+.plan-custom{border-style:dashed}
+.plan-custom .plan-tag{background:var(--paper-2);color:var(--ink)}
+.plan-dp{font-family:var(--display);font-style:italic;font-weight:900;font-size:52px;line-height:1}
+.plan-when{font-weight:600}
+.plan-rest{color:var(--ink-2);font-size:15px}
+.pay-steps-title{font-family:var(--display);font-weight:800;font-style:italic;font-size:24px;text-transform:uppercase;margin:32px 0 12px}
+.pay-steps{list-style:none;margin:0 0 14px;padding:0;counter-reset:st;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;border-top:2.5px solid var(--ink);padding-top:16px}
+.pay-steps li{counter-increment:st;display:flex;flex-direction:column;gap:4px}
+.pay-steps li::before{content:counter(st);width:36px;height:36px;border-radius:50%;background:var(--pink);color:var(--ink);font-family:var(--display);font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+.pay-steps b{font-family:var(--display);font-weight:800;font-size:19px;text-transform:uppercase}
+.pay-steps span{color:var(--ink-2);font-size:15px}
+@media (max-width:900px){.pay{grid-template-columns:1fr;gap:24px}.pay .design-head{position:static}.pay-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.plans{grid-template-columns:1fr}}
 /* faq */
 .faq{display:flex;flex-direction:column;border-top:2.5px solid var(--ink)}
 .faq details{border-bottom:1.5px solid var(--line)}
@@ -1094,7 +1114,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none;bo
 .result.show{display:flex}
 .result .row{display:flex;gap:12px;flex-wrap:wrap}
 .err{grid-column:1/-1;color:var(--pink);font-weight:600;min-height:1em}
-@media (max-width:860px){.contact{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+@media (max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}}
+.card,.card *{min-width:0;overflow-wrap:anywhere}
 
 footer{background:var(--pink);border-top:2.5px solid var(--ink);padding:48px 0}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:32px}
@@ -1105,7 +1126,7 @@ footer small{font-size:14px}
 .office{font-style:normal;font-size:16px;line-height:1.5;max-width:60ch;display:flex;flex-direction:column;gap:4px}
 .office-label{font-family:var(--display);font-weight:800;font-style:italic;font-size:20px;letter-spacing:1px;text-transform:uppercase}
 .office a{font-weight:600;text-underline-offset:3px;margin-top:4px;min-height:32px;display:inline-flex;align-items:center;width:fit-content}
-</style>
+/* nav-fit */@media (max-width:480px){.nav ul{justify-content:space-between;gap:12px}.nav ul a{font-size:14px;letter-spacing:.5px}}</style>
 </head>
 <body>
 
@@ -1120,6 +1141,7 @@ footer small{font-size:14px}
       <li><a href="#media">Work with us</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <div class="lang" aria-label="Language"><a href="/" aria-current="true" hreflang="en">EN</a><a href="/id" hreflang="id" lang="id">ID</a></div>
     <a class="btn btn-pink" href="https://wa.me/6281918181840?text=Hi%20Avi%2C%20I%20want%20to%20book%20a%20Kemal%20Sports%20trip.">Book a trip</a>
   </div>
 </nav>
@@ -1130,7 +1152,7 @@ footer small{font-size:14px}
   <div class="wrap">
     <div class="hero-main">
       <p class="eyebrow">Entertainer · Sports fan · The voice of Kemal Sports</p>
-      <h1>He doesn't just cover the game. <em>He takes you to it.</em></h1>
+      <h1>We don't just cover the game. <em>We take you to it.</em></h1>
       <p class="lede">Basketball, F1, UFC, football and NFL, talked about the way fans actually talk about them. Eight sports podcasts on YouTube, and hosted fan trips to the biggest matches in Europe.</p>
       <div class="ctas">
         <a class="btn btn-ink" href="#media">Work with our media</a>
@@ -1157,7 +1179,7 @@ footer small{font-size:14px}
     <div class="sec-head">
       <span class="slash" aria-hidden="true"></span>
       <h2 id="h-stats">The numbers</h2>
-      <p class="lede">One host, four channels, one audience that shows up for every match.</p>
+      <p class="lede">A group of hosts, four channels, one audience that shows up for every match.</p>
     </div>
     <div class="board">
       <div class="cell"><span class="plat">YouTube</span><span class="num">1.32M</span><span class="sub">subscribers · 1.3K videos</span><a href="https://www.youtube.com/@KemalPaleviTV">@KemalPaleviTV</a></div>
@@ -1264,7 +1286,7 @@ footer small{font-size:14px}
         <figcaption><b>Departure day</b><span>The squad, checked in and ready</span></figcaption>
       </figure>
       <figure class="tile gg">
-        <img src="img/trip-dinner.jpg" alt="Kemal Palevi and travellers in F1 team shirts at a group dinner" width="750" height="1000" decoding="async" style="object-position:center 85%">
+        <img src="img/trip-dinner.jpg" alt="Kemal Palevi and travellers in F1 team shirts at a group dinner" width="938" height="1000" decoding="async" style="object-position:30% 40%">
         <figcaption><b>Team dinner</b><span>Ferrari red, after the track</span></figcaption>
       </figure>
     </div>
@@ -1382,21 +1404,38 @@ footer small{font-size:14px}
         <li><b>Not a luxury trip, but you're looked after</b><span>You won't be waited on hand and foot. Your hosts look after your health, comfort and happiness, 100%, from departure to the flight home.</span></li>
       </ol>
     </div>
+
+    <div class="pay" id="payment" aria-labelledby="h-pay">
+      <div class="design-head">
+        <p class="eyebrow">Payment options</p>
+        <h3 id="h-pay">Pay in stages.</h3>
+        <p class="lede">Every trip package can be paid in stages. Pick the plan that fits you.</p>
+      </div>
+      <div>
+        <ol class="plans">
+        <li class="plan"><span class="plan-tag">Normal</span><b class="plan-dp">DP 80%</b><span class="plan-when">80% deposit when you book.</span><span class="plan-rest">The remaining 20% is paid before departure.</span></li>
+        <li class="plan"><span class="plan-tag">Special</span><b class="plan-dp">DP 50%</b><span class="plan-when">50% deposit when you book.</span><span class="plan-rest">25% the following month, and the final 25% before departure.</span></li>
+        <li class="plan"><span class="plan-tag">Super</span><b class="plan-dp">DP 30%</b><span class="plan-when">30% deposit when you book.</span><span class="plan-rest">Then 20%, 20% and 30% in three instalments.</span></li>
+        <li class="plan plan-custom"><span class="plan-tag">Custom</span><b class="plan-dp">DP ?</b><span class="plan-when">Have another way to pay in mind?</span><span class="plan-rest">Talk to us and we'll work out a plan that suits you.</span></li>
+        </ol>
+        <h4 class="pay-steps-title">How it works</h4>
+        <ol class="pay-steps"><li><b>Message us</b><span>Pick your trip package and payment plan.</span></li><li><b>Pay the deposit</b><span>Transfer the deposit for your plan.</span></li><li><b>Tickets secured</b><span>We buy your tickets.</span></li><li><b>Pay the balance</b><span>Pay the rest in instalments before departure.</span></li></ol>
+        <p class="fixture-note">Seats are limited. Payment plans apply to all trip packages. To book, message Avi on WhatsApp at +62 819-1818-1840.</p>
+      </div>
+    </div>
     <div class="sec-head" style="margin:88px 0 24px">
       <h2 id="h-faq" style="font-size:clamp(36px,5vw,56px)">Trip FAQ</h2>
     </div>
     <div class="faq">
-      <details><summary><h3 class="q">What's included in a Kemal Sports trip?</h3></summary><p>Event tickets, return flights from Jakarta, accommodation and a tour leader. Each trip's itinerary above lists exactly what's included and what isn't. <span class="ph">[Confirm: meals, airport transfers, travel insurance]</span></p></details>
+      <details><summary><h3 class="q">What's included in a Kemal Sports trip?</h3></summary><p>Event tickets, return flights from Jakarta, accommodation and a tour leader. Each trip's itinerary above lists exactly what's included and what isn't.</p></details>
       <details><summary><h3 class="q">How do I book a Kemal Sports trip?</h3></summary><p>Message Avi Tedjo Baskoro, our Wingman, on WhatsApp at +62 819-1818-1840, or tap Book this trip on any trip above. He confirms availability, sends the itinerary and holds your seat. Seats are limited per trip.</p></details>
-      <details><summary><h3 class="q">How does payment work for Kemal Sports trips?</h3></summary><p><span class="ph">[Deposit amount, payment schedule and accepted methods]</span></p></details>
+      <details><summary><h3 class="q">How does payment work for Kemal Sports trips?</h3></summary><p>Pay in stages. Choose a plan: 80% deposit at booking and 20% before departure; 50% deposit, 25% the following month and 25% before departure; or 30% deposit followed by 20%, 20% and 30% in three instalments. Want a different plan? Talk to us. Your tickets are bought once the deposit is in, and the balance must be paid before departure.</p></details>
       <details><summary><h3 class="q">Do I need a visa for a Kemal Sports trip?</h3></summary><p>Indonesian passport holders need a Schengen visa for Italy and Spain, an Australian visa for the Australian Open and a UK visa for Download Festival. Visas are not included in the package price. We help you with the visa application. If a visa is refused, the deposit and the visa fee are non-refundable.</p></details>
       <details><summary><h3 class="q">Can I upgrade to a hotel?</h3></summary><p>Yes. The group stays together in an Airbnb, but if you'd be more comfortable in a hotel, we'll help you find one.</p></details>
       <details><summary><h3 class="q">Can I watch other matches or shows during free time?</h3></summary><p>Yes. Tickets for other matches aren't included in the package price, but we can help you plan around them.</p></details>
       <details><summary><h3 class="q">Can I extend my trip?</h3></summary><p>Yes. Tell us when you book and we'll help adjust your dates.</p></details>
       <details><summary><h3 class="q">Can children join?</h3></summary><p>Yes. Our trips are open to all ages.</p></details>
       <details><summary><h3 class="q">I live outside Jakarta. Can I join?</h3></summary><p>Yes. The group departs together from Jakarta, or you can meet the group at the destination if that's easier.</p></details>
-      <details><summary><h3 class="q">When are kick-off times confirmed?</h3></summary><p>UEFA and Serie A confirm kick-off times closer to matchday. Serie A sets the exact Derby date (14 or 15 Feb). We plan the itinerary around both options.</p></details>
-      <details><summary><h3 class="q">Can I join one trip only, or do Como Week?</h3></summary><p>Book any single trip, or combine Trips 01 and 02 into Como Week. Message us for combined pricing.</p></details>
     </div>
   </div>
 </section>
