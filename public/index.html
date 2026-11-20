@@ -1159,7 +1159,7 @@ footer small{font-size:14px}
 .office{font-style:normal;font-size:16px;line-height:1.5;max-width:60ch;display:flex;flex-direction:column;gap:4px}
 .office-label{font-family:var(--display);font-weight:800;font-style:italic;font-size:20px;letter-spacing:1px;text-transform:uppercase}
 .office a{font-weight:600;text-underline-offset:3px;margin-top:4px;min-height:32px;display:inline-flex;align-items:center;width:fit-content}
-/* nav-fit */@media (max-width:480px){.nav ul{justify-content:space-between;gap:12px}.nav ul a{font-size:14px;letter-spacing:.5px}}</style>
+/* nav-fit */@media (max-width:480px){.nav ul{justify-content:space-between;gap:12px}.nav ul a{font-size:14px;letter-spacing:.5px}}/* partners */.partners{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2.5px solid var(--ink);background:var(--paper)}.partner{display:flex;flex-direction:column;gap:18px;padding:28px;border-right:1.5px solid var(--line)}.partner:last-child{border-right:0}.partner-logo{height:140px;display:flex;align-items:center;justify-content:center}.partner-logo img{width:auto;max-width:100%;object-fit:contain}.partner h3{font-size:26px}@media (max-width:860px){.partners{grid-template-columns:1fr}.partner{border-right:0;border-bottom:1.5px solid var(--line)}.partner:last-child{border-bottom:0}.partner-logo{height:120px}}</style>
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
@@ -1543,6 +1543,33 @@ footer small{font-size:14px}
       <div><h3>Get the media kit</h3><p class="lede">Packages, rate card and full audience insights.</p></div>
       <a class="btn btn-pink js-media" href="#contact">Request the media kit</a>
     </div>
+  </div>
+</section>
+
+<section id="partners" aria-labelledby="h-partners" style="background:var(--paper-2);border-top:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="slash" aria-hidden="true"></span>
+      <h2 id="h-partners">Our partners</h2>
+      <p class="lede">The media, community and travel partners behind Kemal Sports.</p>
+    </div>
+    <ul class="partners">
+      <li class="partner">
+        <p class="eyebrow">Media partner</p>
+        <div class="partner-logo"><img src="/img/partners/infipop.png" width="281" height="281" alt="Infipop logo" loading="lazy" decoding="async" style="height:110px"></div>
+        <h3>Infipop</h3>
+      </li>
+      <li class="partner">
+        <p class="eyebrow">Community partner</p>
+        <div class="partner-logo"><img src="/img/partners/plesbol.png" width="476" height="131" alt="Plesbol logo" loading="lazy" decoding="async" style="height:72px"></div>
+        <h3>Plesbol</h3>
+      </li>
+      <li class="partner">
+        <p class="eyebrow">Tour &amp; travel network</p>
+        <div class="partner-logo"><img src="/img/partners/tln.png" width="307" height="174" alt="Traveling Luar Negeri (TLN) logo" loading="lazy" decoding="async" style="height:104px"></div>
+        <h3>Traveling Luar Negeri</h3>
+      </li>
+    </ul>
   </div>
 </section>
 
