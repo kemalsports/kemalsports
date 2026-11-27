@@ -634,20 +634,23 @@ export const posts = [
     updated: '2026-11-27',
     image: { src: '/img/trip-grandstand.jpg', width: 800, height: 1000 },
     en: {
-      slug: 'sepang-circuit-malaysia-race-trip-diary',
-      category: 'Trip diary · Motorsport',
-      short: 'Sepang, Malaysia',
-      title: 'Sepang: the circuit next door, and why Indonesian fans should go',
-      seoTitle: 'Sepang International Circuit Trip from Indonesia: Race Weekend Guide | Kemal Sports',
+      slug: 'f1-bahrain-gp-malaysia-sepang-2026-trip-diary',
+      category: 'Trip diary · F1',
+      short: 'F1 Bahrain GP in Malaysia 2026',
+      title: 'F1 Bahrain GP in Malaysia 2026: our weekend at Sepang',
+      seoTitle: 'F1 Bahrain GP in Malaysia 2026 at Sepang: Trip Diary from Indonesia | Kemal Sports',
       description:
-        'Kemal on our race weekend trip to Sepang International Circuit in Malaysia: the grandstand, the heat and the rain, getting there from Kuala Lumpur, and its Formula 1 history.',
-      dek: 'One of the closest world-class circuits to Indonesia, with a grandstand that feels built for fans. Here is what our weekend at Sepang was like.',
-      imageAlt: 'Kemal Sports group with the Indonesian flag in a grandstand opposite the pit building',
-      caption: 'Our group in the main grandstand.',
+        'Kemal on our trip to the F1 Bahrain GP in Malaysia, held at Sepang International Circuit on 2–4 October 2026: the grandstand, the heat and rain, getting there from Kuala Lumpur, and tips for Indonesian fans.',
+      dek: 'Formula 1 came back to Sepang for the first time since 2017, and it was a short flight from Jakarta. Here is what the F1 Bahrain GP in Malaysia weekend was like.',
+      imageAlt: 'Kemal Sports group with the Indonesian flag in the Sepang main grandstand opposite the pit building',
+      caption: 'Our group in the main grandstand at the F1 Bahrain GP in Malaysia, Sepang, 2026.',
       answer:
-        '<strong>Sepang International Circuit</strong> is in Selangor, Malaysia, about 60 km south of Kuala Lumpur and right next to Kuala Lumpur International Airport. It hosted the <strong>Malaysian Formula 1 Grand Prix from 1999 to 2017</strong> and is still one of the best circuits in Asia to watch a race. For Indonesian fans it is a short flight, and <strong>no visa is needed</strong> for a short visit to Malaysia.',
+        'The <strong>F1 Bahrain GP in Malaysia</strong> was the 2026 Bahrain Grand Prix, moved to <strong>Sepang International Circuit</strong> and held on the <strong>weekend of 2–4 October 2026</strong>, with the race on Sunday 4 October. It was the first Formula 1 race at Sepang since the last Malaysian Grand Prix in 2017. Sepang is about 60 km south of Kuala Lumpur, next to KLIA airport, and Indonesian fans need <strong>no visa</strong> for a short visit to Malaysia.',
       body: `
-<p>When people think about watching a race abroad, they think Europe. But one of the best circuits in the world is a short flight from Jakarta. We took the group to Sepang, and I came home wondering why more Indonesians do not do this.</p>
+<p>When people think about watching a race abroad, they think Europe. But in 2026 Formula 1 came to a circuit that is a short flight from Jakarta. The Bahrain Grand Prix moved to Sepang, and we took the Kemal Sports group. I came home wondering why more Indonesians do not do this.</p>
+
+<h2>A Bahrain race in Malaysia?</h2>
+<p>Yes, that was the official name: the <strong>F1 Bahrain GP in Malaysia</strong>. The 2026 Bahrain Grand Prix was relocated to Sepang, so it kept its name but raced in Selangor. For fans in Southeast Asia that was a gift. F1 had not raced at Sepang since the last Malaysian Grand Prix in 2017.</p>
 
 <h2>A circuit built for watching</h2>
 <p>Sepang was designed by Hermann Tilke, the same designer behind many modern F1 tracks. The main grandstand is the signature: a huge covered stand, with the long back straight and the main straight running either side of the final hairpin. From there you can see a lot of the action without moving.</p>
@@ -659,8 +662,8 @@ export const posts = [
 <h2>Getting there</h2>
 <p>The circuit is right next to <strong>KLIA</strong>, Kuala Lumpur’s main airport. You can stay near the airport or in the city. From the city it is around an hour by car, longer on race day with the traffic. On our trip we arrange transport as a group, so nobody is stuck waiting for a ride after the race.</p>
 
-<h2>The Formula 1 story</h2>
-<p>Formula 1 raced at Sepang from 1999 until 2017. It was one of the first races in Asia on the modern calendar, and for a lot of Indonesian fans of my generation, the Malaysian Grand Prix was the closest F1 ever felt. I still hope it comes back. Until then, the circuit is very much alive with other big race weekends.</p>
+<h2>Why this one felt personal</h2>
+<p>The Malaysian Grand Prix ran at Sepang from 1999 until 2017. For a lot of Indonesian fans of my generation, it was the closest F1 ever felt. Standing in that grandstand in October 2026, with our flag, watching F1 cars on that track again, was a moment I did not expect to get.</p>
 
 <h2>Practical bits for Indonesian fans</h2>
 <ul>
@@ -670,40 +673,44 @@ export const posts = [
 </ul>
 
 <h2>Want to come?</h2>
-<p>If you want to join our next trip to Sepang, message us. For more racing in the region, read my <a href="/journal/singapore-grand-prix-2026-night-race-trip-diary">Singapore 2026 night race diary</a>.</p>
+<p>If you want to join our next F1 trip in Asia, message us. For more racing in the region, read my <a href="/journal/singapore-grand-prix-2026-night-race-trip-diary">Singapore 2026 night race diary</a>.</p>
 `,
       trip: {
-        comp: 'Motorsport · Malaysia',
-        date: 'Race weekend',
-        name: 'Sepang trip',
+        comp: 'F1 · Malaysia',
+        date: '2–4 October 2026',
+        name: 'F1 Bahrain GP in Malaysia',
         venue: 'Sepang International Circuit, Malaysia',
         price: null,
-        wa: 'Hi Avi, I want to join the next Kemal Sports trip to Sepang.',
+        wa: 'Hi Avi, I want to join the next Kemal Sports F1 trip in Asia.',
       },
       faq: [
+        { q: 'What was the F1 Bahrain GP in Malaysia?', a: 'It was the 2026 Bahrain Grand Prix, relocated to Sepang International Circuit in Malaysia and held on 2–4 October 2026, with the race on Sunday 4 October.' },
+        { q: 'When did F1 last race at Sepang before 2026?', a: 'The last Formula 1 race at Sepang before 2026 was the 2017 Malaysian Grand Prix. The Malaysian Grand Prix ran there from 1999 to 2017.' },
         { q: 'Where is Sepang International Circuit?', a: 'Sepang International Circuit is in Selangor, Malaysia, about 60 km south of Kuala Lumpur and next to Kuala Lumpur International Airport (KLIA).' },
-        { q: 'Does Formula 1 still race in Malaysia?', a: 'No. The Malaysian Formula 1 Grand Prix was held at Sepang from 1999 to 2017. The circuit still hosts other major race weekends.' },
         { q: 'Do Indonesians need a visa to visit Malaysia?', a: 'No. Indonesian passport holders can visit Malaysia for a short stay without a visa. The passport should be valid for at least six months.' },
         { q: 'How do you get to Sepang circuit from Kuala Lumpur?', a: 'By car or arranged transport, around an hour from the city centre and longer on race day. The circuit is close to KLIA.' },
-        { q: 'Does Kemal Sports run trips to Sepang?', a: 'Yes. Message the Kemal Sports team on WhatsApp to hear about the next Sepang trip first.' },
+        { q: 'Did Kemal Sports take a group to the F1 Bahrain GP in Malaysia?', a: 'Yes. Kemal Sports took a group of Indonesian fans to Sepang for the 2026 race weekend. Message the team on WhatsApp to hear about the next F1 trip first.' },
       ],
       signoff: 'See you in the grandstand. Kemal',
     },
     id: {
-      slug: 'trip-sirkuit-sepang-malaysia',
-      category: 'Catatan trip · Motorsport',
-      short: 'Sepang, Malaysia',
-      title: 'Sepang: sirkuit tetangga, dan kenapa fans Indonesia harus ke sana',
-      seoTitle: 'Trip Sirkuit Sepang Malaysia dari Indonesia: Panduan Akhir Pekan Balap | Kemal Sports',
+      slug: 'trip-f1-bahrain-gp-malaysia-sepang-2026',
+      category: 'Catatan trip · F1',
+      short: 'F1 Bahrain GP in Malaysia 2026',
+      title: 'F1 Bahrain GP in Malaysia 2026: akhir pekan kami di Sepang',
+      seoTitle: 'F1 Bahrain GP in Malaysia 2026 di Sepang: Catatan Trip dari Indonesia | Kemal Sports',
       description:
-        'Kemal cerita soal trip akhir pekan balap kami ke Sepang International Circuit, Malaysia: tribun utamanya, panas dan hujannya, cara ke sana dari Kuala Lumpur, dan sejarah Formula 1-nya.',
-      dek: 'Salah satu sirkuit kelas dunia paling dekat dengan Indonesia, dengan tribun yang terasa dibangun untuk fans. Begini akhir pekan kami di Sepang.',
-      imageAlt: 'Rombongan Kemal Sports dengan bendera Indonesia di tribun seberang gedung pit',
-      caption: 'Rombongan kami di tribun utama.',
+        'Kemal cerita soal trip kami ke F1 Bahrain GP in Malaysia di Sepang International Circuit, 2–4 Oktober 2026: tribun utama, panas dan hujan, cara ke sana dari Kuala Lumpur, dan tips untuk fans Indonesia.',
+      dek: 'Formula 1 kembali ke Sepang untuk pertama kalinya sejak 2017, dan cuma penerbangan singkat dari Jakarta. Begini akhir pekan F1 Bahrain GP in Malaysia.',
+      imageAlt: 'Rombongan Kemal Sports dengan bendera Indonesia di tribun utama Sepang, seberang gedung pit',
+      caption: 'Rombongan kami di tribun utama F1 Bahrain GP in Malaysia, Sepang, 2026.',
       answer:
-        '<strong>Sepang International Circuit</strong> ada di Selangor, Malaysia, sekitar 60 km di selatan Kuala Lumpur dan tepat di sebelah Bandara Internasional Kuala Lumpur. Sirkuit ini menjadi tuan rumah <strong>Grand Prix Formula 1 Malaysia dari 1999 sampai 2017</strong> dan masih jadi salah satu sirkuit terbaik di Asia untuk nonton balapan. Untuk fans Indonesia, penerbangannya singkat dan <strong>tanpa visa</strong> untuk kunjungan singkat ke Malaysia.',
+        '<strong>F1 Bahrain GP in Malaysia</strong> adalah Grand Prix Bahrain 2026 yang dipindah ke <strong>Sepang International Circuit</strong> dan digelar pada <strong>akhir pekan 2–4 Oktober 2026</strong>, dengan balapan hari Minggu 4 Oktober. Ini balapan Formula 1 pertama di Sepang sejak Grand Prix Malaysia terakhir tahun 2017. Sepang ada sekitar 60 km di selatan Kuala Lumpur, di sebelah bandara KLIA, dan fans Indonesia <strong>tidak butuh visa</strong> untuk kunjungan singkat ke Malaysia.',
       body: `
-<p>Kalau orang membayangkan nonton balapan di luar negeri, yang terpikir Eropa. Padahal salah satu sirkuit terbaik di dunia cuma penerbangan singkat dari Jakarta. Kami bawa rombongan ke Sepang, dan aku pulang dengan pertanyaan: kenapa nggak lebih banyak orang Indonesia ke sini?</p>
+<p>Kalau orang membayangkan nonton balapan di luar negeri, yang terpikir Eropa. Tapi di 2026 Formula 1 datang ke sirkuit yang cuma penerbangan singkat dari Jakarta. Grand Prix Bahrain pindah ke Sepang, dan kami bawa rombongan Kemal Sports. Aku pulang dengan pertanyaan: kenapa nggak lebih banyak orang Indonesia ke sini?</p>
+
+<h2>Balapan Bahrain di Malaysia?</h2>
+<p>Ya, itu nama resminya: <strong>F1 Bahrain GP in Malaysia</strong>. Grand Prix Bahrain 2026 dipindah ke Sepang, jadi namanya tetap, tapi balapannya di Selangor. Untuk fans Asia Tenggara, ini hadiah. F1 belum pernah balapan di Sepang lagi sejak Grand Prix Malaysia terakhir tahun 2017.</p>
 
 <h2>Sirkuit yang dibangun untuk ditonton</h2>
 <p>Sepang dirancang oleh Hermann Tilke, perancang yang sama di balik banyak sirkuit F1 modern. Ciri khasnya tribun utama: tribun besar beratap, dengan trek lurus belakang dan trek lurus utama di kedua sisi tikungan hairpin terakhir. Dari situ kamu bisa lihat banyak aksi tanpa pindah tempat.</p>
@@ -715,8 +722,8 @@ export const posts = [
 <h2>Cara ke sana</h2>
 <p>Sirkuitnya tepat di sebelah <strong>KLIA</strong>, bandara utama Kuala Lumpur. Kamu bisa menginap dekat bandara atau di kota. Dari kota sekitar satu jam naik mobil, lebih lama di hari balapan karena macet. Di trip kami, transportasi diatur untuk rombongan, jadi nggak ada yang terjebak menunggu jemputan setelah balapan.</p>
 
-<h2>Cerita Formula 1-nya</h2>
-<p>Formula 1 balapan di Sepang dari 1999 sampai 2017. Ini salah satu balapan Asia pertama di kalender modern, dan untuk banyak fans Indonesia segenerasiku, Grand Prix Malaysia adalah saat F1 terasa paling dekat. Aku masih berharap F1 kembali. Sampai saat itu, sirkuitnya tetap hidup dengan akhir pekan balap besar lainnya.</p>
+<h2>Kenapa yang ini terasa personal</h2>
+<p>Grand Prix Malaysia digelar di Sepang dari 1999 sampai 2017. Untuk banyak fans Indonesia segenerasiku, itu saat F1 terasa paling dekat. Berdiri di tribun itu di Oktober 2026, bawa bendera kita, nonton mobil F1 di trek itu lagi, adalah momen yang nggak pernah aku sangka bakal datang.</p>
 
 <h2>Hal praktis untuk fans Indonesia</h2>
 <ul>
@@ -726,22 +733,23 @@ export const posts = [
 </ul>
 
 <h2>Mau ikut?</h2>
-<p>Kalau mau ikut trip ke Sepang berikutnya, chat kami. Untuk balapan lain di kawasan ini, baca <a href="/id/jurnal/trip-f1-singapura-2026">catatan balapan malam Singapura 2026</a> aku.</p>
+<p>Kalau mau ikut trip F1 berikutnya di Asia, chat kami. Untuk balapan lain di kawasan ini, baca <a href="/id/jurnal/trip-f1-singapura-2026">catatan balapan malam Singapura 2026</a> aku.</p>
 `,
       trip: {
-        comp: 'Motorsport · Malaysia',
-        date: 'Akhir pekan balap',
-        name: 'Trip Sepang',
+        comp: 'F1 · Malaysia',
+        date: '2–4 Oktober 2026',
+        name: 'F1 Bahrain GP in Malaysia',
         venue: 'Sepang International Circuit, Malaysia',
         price: null,
-        wa: 'Halo Avi, saya mau ikut trip Kemal Sports berikutnya ke Sepang.',
+        wa: 'Halo Avi, saya mau ikut trip F1 Kemal Sports berikutnya di Asia.',
       },
       faq: [
+        { q: 'Apa itu F1 Bahrain GP in Malaysia?', a: 'Itu Grand Prix Bahrain 2026 yang dipindah ke Sepang International Circuit, Malaysia, dan digelar 2–4 Oktober 2026, dengan balapan hari Minggu 4 Oktober.' },
+        { q: 'Kapan terakhir F1 balapan di Sepang sebelum 2026?', a: 'Balapan Formula 1 terakhir di Sepang sebelum 2026 adalah Grand Prix Malaysia 2017. Grand Prix Malaysia digelar di sana dari 1999 sampai 2017.' },
         { q: 'Di mana Sepang International Circuit?', a: 'Sepang International Circuit ada di Selangor, Malaysia, sekitar 60 km di selatan Kuala Lumpur dan dekat Bandara Internasional Kuala Lumpur (KLIA).' },
-        { q: 'Apakah Formula 1 masih balapan di Malaysia?', a: 'Tidak. Grand Prix Formula 1 Malaysia digelar di Sepang dari 1999 sampai 2017. Sirkuitnya masih menggelar akhir pekan balap besar lainnya.' },
         { q: 'Apakah orang Indonesia butuh visa ke Malaysia?', a: 'Tidak. Pemegang paspor Indonesia bisa berkunjung singkat ke Malaysia tanpa visa. Paspor sebaiknya berlaku minimal enam bulan.' },
         { q: 'Bagaimana cara ke sirkuit Sepang dari Kuala Lumpur?', a: 'Naik mobil atau transportasi yang diatur, sekitar satu jam dari pusat kota dan lebih lama di hari balapan. Sirkuitnya dekat KLIA.' },
-        { q: 'Apakah Kemal Sports punya trip ke Sepang?', a: 'Ya. Chat tim Kemal Sports di WhatsApp supaya dikabari duluan untuk trip Sepang berikutnya.' },
+        { q: 'Apakah Kemal Sports bawa rombongan ke F1 Bahrain GP in Malaysia?', a: 'Ya. Kemal Sports membawa rombongan fans Indonesia ke Sepang untuk akhir pekan balapan 2026. Chat tim di WhatsApp supaya dikabari duluan untuk trip F1 berikutnya.' },
       ],
       signoff: 'Sampai ketemu di tribun. Kemal',
     },
