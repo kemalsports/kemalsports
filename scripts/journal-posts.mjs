@@ -1,0 +1,751 @@
+// Trip Journal content. Each post has an English and an Indonesian version.
+// Add a new post here, then run `pnpm journal` to rebuild the pages, homepage strip and sitemap.
+// Posts are listed newest first by `published`.
+
+const WA = 'https://wa.me/6281918181840?text='
+
+export const posts = [
+  {
+    key: 'como-psg',
+    published: '2026-11-27',
+    updated: '2026-11-27',
+    image: { src: '/img/journal-como-lake.jpg', width: 1200, height: 806 },
+    en: {
+      slug: 'como-vs-psg-champions-league-trip',
+      category: 'Match-day guide',
+      short: 'Como vs PSG',
+      title: 'Como vs PSG: the Champions League night I would fly halfway around the world for',
+      seoTitle: 'Como vs PSG 2027: Champions League Trip from Indonesia | Kemal Sports',
+      description:
+        'Como host Paris Saint-Germain at Stadio Sinigaglia on 20 January 2027. Kemal on why it is the trip of the season, what match day by the lake looks like, and how to come with us from Indonesia.',
+      dek: 'A lakeside ground, a club in its first-ever Champions League season, and PSG coming to town. Here is why I could not leave this one off the calendar.',
+      imageAlt: 'Illustration: a small floodlit football stadium on the shore of a lake at dusk, with fans walking along the promenade',
+      caption: 'Match night by the lake. Illustration.',
+      answer:
+        'Como vs Paris Saint-Germain is on <strong>Wednesday 20 January 2027</strong> at Stadio Giuseppe Sinigaglia, right on the shore of Lake Como, in Como’s first-ever Champions League season. Our hosted trip from Indonesia starts from <strong>Rp 44,000,000 per person</strong>, with your match ticket, flights, accommodation and a tour leader sorted.',
+      body: `
+<p>Every season there is one fixture I circle before anything else. For 2027 it is not a final and it is not a derby. It is Como at home to PSG.</p>
+<p>If you only started watching Italian football recently, Como might look like a new club. They are not. They are an old club that spent years in the lower leagues, came back up to Serie A, and now, in their first-ever Champions League season, they get to host one of the richest teams in Europe in a stadium that sits basically on the water.</p>
+
+<h2>A small ground for a very big night</h2>
+<p>Stadio Giuseppe Sinigaglia is not San Siro. It is small, it is old, and the lake is right behind one of the stands. To meet UEFA standards for this season it was rebuilt in about 90 days. Think about that the next time someone in Jakarta says a renovation will take “two weeks, max”.</p>
+<p>What I love about grounds like this is that you are close to everything. You hear the players talking. You feel the away end. You are not watching football on a giant screen inside a stadium, you are watching football.</p>
+
+<h2>What match day looks like with us</h2>
+<p>I do not like trips where you only see the hotel and the stadium. So match day on this one goes like this:</p>
+<ul>
+  <li><strong>Boat ride across the lake.</strong> We get on the water during the day, because you cannot come to Lake Como and not do that.</li>
+  <li><strong>Walk to the stadium together.</strong> The whole group, scarves on, the town filling up with fans.</li>
+  <li><strong>Post-match by the water.</strong> Win, lose or draw, we sit by the lake afterwards and argue about it. That is half the fun.</li>
+</ul>
+
+<h2>You do not need to be a Como fan</h2>
+<p>Honestly, most people who ask me about this trip are not Como fans. They support Milan, Inter, Juve, Arsenal, United, whoever. They want it because it is a rare kind of football story: the small lakeside club against the superclub, in a competition Como have never played in before.</p>
+<p>I am not going to promise you a lineup. PSG’s squad will be whatever it is in January. What I can promise is that the atmosphere for a club’s first Champions League nights is something special, and you only get to see it once.</p>
+
+<h2>The practical bits</h2>
+<p>Como is about an hour from Milan by train, so most trips fly in through Milan. January in northern Italy is cold, often close to zero at night, so bring real layers, not just the jacket you wear to the mall.</p>
+<p>You will need a <strong>Schengen visa</strong> as an Indonesian passport holder. I wrote a separate guide on that: <a href="/journal/european-football-trip-from-indonesia-tickets-visa-cost">tickets, visa and what a football trip to Europe really costs</a>.</p>
+
+<h2>Make it Como Week</h2>
+<p>Seven days later, on <strong>27 January 2027</strong>, Como play <strong>FC Barcelona at the rebuilt Camp Nou</strong>. Two countries, two Champions League nights, one week. If you can get the time off work, that is the trip I would pick. Ask us about Como Week when you message.</p>
+`,
+      trip: {
+        comp: 'UEFA Champions League',
+        date: 'Wed 20 Jan 2027',
+        name: 'Como vs Paris Saint-Germain',
+        venue: 'Stadio Giuseppe Sinigaglia, Lake Como',
+        price: 'From Rp 44,000,000 per person',
+        wa: 'Hi Avi, I want to book the Como vs PSG trip (20 Jan 2027).',
+      },
+      faq: [
+        { q: 'When is Como vs PSG?', a: 'Wednesday 20 January 2027, at Stadio Giuseppe Sinigaglia in Como, Italy. Kick-off time is confirmed by UEFA closer to the date.' },
+        { q: 'How much is the Kemal Sports Como vs PSG trip?', a: 'It starts from Rp 44,000,000 per person and includes the match ticket, flights, accommodation and a tour leader.' },
+        { q: 'Do Indonesians need a visa to watch football in Italy?', a: 'Yes. Indonesian passport holders need a Schengen visa for Italy. Apply up to six months before you travel and no later than 15 days before.' },
+        { q: 'Can I pay for the trip in instalments?', a: 'Yes. You can pay an 80%, 50% or 30% deposit and the rest in stages before departure, or ask us for a custom plan.' },
+        { q: 'Can I join the trip on my own?', a: 'Of course. Most people come solo and go home with a group of new friends.' },
+      ],
+      signoff: 'See you by the lake. Kemal',
+    },
+    id: {
+      slug: 'como-vs-psg-liga-champions',
+      category: 'Panduan hari pertandingan',
+      short: 'Como vs PSG',
+      title: 'Como vs PSG: malam Liga Champions yang bikin aku rela terbang setengah dunia',
+      seoTitle: 'Trip Como vs PSG 2027 dari Indonesia: Liga Champions | Kemal Sports',
+      description:
+        'Como menjamu Paris Saint-Germain di Stadio Sinigaglia, 20 Januari 2027. Kemal cerita kenapa ini trip paling seru musim ini, seperti apa hari pertandingan di tepi danau, dan cara ikut dari Indonesia.',
+      dek: 'Stadion di tepi danau, klub yang baru pertama kali main di Liga Champions, dan PSG datang bertandang. Ini alasan aku nggak bisa melewatkan laga ini.',
+      imageAlt: 'Ilustrasi: stadion sepak bola kecil dengan lampu menyala di tepi danau saat senja, dengan fans berjalan di sepanjang promenade',
+      caption: 'Malam pertandingan di tepi danau. Ilustrasi.',
+      answer:
+        'Como vs Paris Saint-Germain digelar <strong>Rabu, 20 Januari 2027</strong> di Stadio Giuseppe Sinigaglia, tepat di tepi Danau Como, di musim Liga Champions pertama dalam sejarah Como. Trip kami dari Indonesia <strong>mulai dari Rp 44.000.000 per orang</strong>, sudah termasuk tiket pertandingan, pesawat, akomodasi dan tour leader.',
+      body: `
+<p>Setiap musim selalu ada satu laga yang aku lingkari duluan. Untuk 2027, itu bukan final dan bukan derby. Itu Como lawan PSG di kandang Como.</p>
+<p>Kalau kamu baru mulai nonton Serie A, Como mungkin kelihatan seperti klub baru. Padahal bukan. Mereka klub tua yang bertahun-tahun di divisi bawah, balik lagi ke Serie A, dan sekarang, di musim Liga Champions pertama mereka, bisa menjamu salah satu tim terkaya di Eropa di stadion yang praktis ada di atas air.</p>
+
+<h2>Stadion kecil, malam yang besar</h2>
+<p>Stadio Giuseppe Sinigaglia bukan San Siro. Kecil, tua, dan danaunya ada tepat di belakang salah satu tribun. Supaya memenuhi standar UEFA musim ini, stadionnya direnovasi dalam sekitar 90 hari. Ingat itu kalau ada yang bilang renovasi di Jakarta “paling dua minggu kok”.</p>
+<p>Yang aku suka dari stadion seperti ini: kamu dekat dengan semuanya. Kedengaran pemain ngobrol. Kerasa suara fans tamu. Kamu bukan nonton bola lewat layar raksasa di dalam stadion, kamu benar-benar nonton bola.</p>
+
+<h2>Hari pertandingan bareng kami</h2>
+<p>Aku nggak suka trip yang isinya cuma hotel dan stadion. Jadi hari pertandingan di trip ini seperti ini:</p>
+<ul>
+  <li><strong>Naik perahu menyeberangi danau.</strong> Siangnya kita ke danau, karena ke Como tanpa naik perahu itu rugi.</li>
+  <li><strong>Jalan kaki bareng ke stadion.</strong> Satu rombongan, syal di leher, kota mulai penuh fans.</li>
+  <li><strong>Selepas laga di tepi danau.</strong> Menang, kalah atau seri, kita duduk di tepi danau dan debat soal pertandingannya. Itu separuh serunya.</li>
+</ul>
+
+<h2>Nggak harus fans Como</h2>
+<p>Jujur, kebanyakan yang tanya soal trip ini bukan fans Como. Ada yang Milanisti, Interisti, Juventini, fans Arsenal, United, macam-macam. Mereka tertarik karena ceritanya langka: klub kecil tepi danau lawan klub raksasa, di kompetisi yang belum pernah Como ikuti.</p>
+<p>Aku nggak bisa janji soal susunan pemain. Skuad PSG di bulan Januari ya apa adanya nanti. Yang bisa aku janjikan: atmosfer malam-malam Liga Champions pertama sebuah klub itu spesial, dan cuma bisa dilihat sekali.</p>
+
+<h2>Hal-hal praktis</h2>
+<p>Como sekitar satu jam naik kereta dari Milan, jadi biasanya kita terbang lewat Milan. Januari di Italia utara dingin, malam bisa mendekati nol derajat. Bawa baju berlapis yang beneran, bukan cuma jaket buat ke mal.</p>
+<p>Pemegang paspor Indonesia butuh <strong>visa Schengen</strong>. Aku tulis panduan terpisah soal ini: <a href="/id/jurnal/nonton-bola-di-eropa-dari-indonesia">tiket, visa dan biaya asli trip bola ke Eropa</a>.</p>
+
+<h2>Jadikan Como Week</h2>
+<p>Tujuh hari kemudian, <strong>27 Januari 2027</strong>, Como main melawan <strong>FC Barcelona di Camp Nou yang baru direnovasi</strong>. Dua negara, dua malam Liga Champions, satu minggu. Kalau bisa dapat cuti, itu trip yang aku pilih. Tanyakan soal Como Week waktu kamu chat kami.</p>
+`,
+      trip: {
+        comp: 'Liga Champions UEFA',
+        date: 'Rabu, 20 Jan 2027',
+        name: 'Como vs Paris Saint-Germain',
+        venue: 'Stadio Giuseppe Sinigaglia, Danau Como',
+        price: 'Mulai dari Rp 44.000.000 per orang',
+        wa: 'Halo Avi, saya mau booking trip Como vs PSG (20 Jan 2027).',
+      },
+      faq: [
+        { q: 'Kapan Como vs PSG?', a: 'Rabu, 20 Januari 2027, di Stadio Giuseppe Sinigaglia, Como, Italia. Jam kick-off dikonfirmasi UEFA menjelang hari pertandingan.' },
+        { q: 'Berapa harga trip Como vs PSG Kemal Sports?', a: 'Mulai dari Rp 44.000.000 per orang, termasuk tiket pertandingan, pesawat, akomodasi dan tour leader.' },
+        { q: 'Apakah orang Indonesia butuh visa untuk nonton bola di Italia?', a: 'Ya. Pemegang paspor Indonesia butuh visa Schengen untuk Italia. Ajukan paling cepat enam bulan dan paling lambat 15 hari sebelum berangkat.' },
+        { q: 'Bisa bayar trip dengan cicilan?', a: 'Bisa. Pilih DP 80%, 50% atau 30% lalu lunasi bertahap sebelum berangkat, atau minta skema khusus ke kami.' },
+        { q: 'Boleh ikut trip sendirian?', a: 'Tentu. Kebanyakan peserta datang sendiri dan pulang dengan teman-teman baru.' },
+      ],
+      signoff: 'Sampai ketemu di tepi danau. Kemal',
+    },
+  },
+
+  {
+    key: 'milan-derby',
+    published: '2026-11-27',
+    updated: '2026-11-27',
+    image: { src: '/img/journal-milan-derby.jpg', width: 1200, height: 806 },
+    en: {
+      slug: 'inter-vs-ac-milan-derby-della-madonnina-trip',
+      category: 'Match-day guide',
+      short: 'Inter vs AC Milan',
+      title: 'Inter vs AC Milan: why the Derby della Madonnina is the one game every fan should see live',
+      seoTitle: 'Inter vs AC Milan Derby 2027 Trip from Indonesia | Kemal Sports',
+      description:
+        'The Derby della Madonnina at San Siro, weekend of 14–15 February 2027. Kemal on the choreographies, how the derby splits Milan in half, and what our hosted trip from Indonesia includes.',
+      dek: 'One city, one stadium, two clubs, and two curvas trying to out-sing each other. This is the game I tell people to see before anything else in Italy.',
+      imageAlt: 'Illustration: a giant fan choreography covering one end of a huge floodlit stadium before kick-off',
+      caption: 'Choreography before kick-off at a big Italian derby. Illustration.',
+      answer:
+        'The Derby della Madonnina between Inter and AC Milan is scheduled for the <strong>weekend of 14–15 February 2027</strong> at Stadio San Siro, Milan. Serie A confirms the exact date and kick-off closer to match day. Our hosted trip from Indonesia starts from <strong>Rp 39,000,000 per person</strong> and includes a pre-derby podcast special recorded in Milan, a San Siro and Duomo tour, and the match.',
+      body: `
+<p>People ask me which single football match they should see live if they only ever go once. My answer is always the same: the Milan derby.</p>
+<p>Not because the football is always beautiful. Sometimes it is a nervous 1–0. It is because nowhere else do two big clubs share one stadium, one city and decades of history, and then meet twice a season to decide who owns the city for the next six months.</p>
+
+<h2>One stadium, two homes</h2>
+<p>Inter and AC Milan both play at San Siro. On derby day, the stadium is split: Inter’s ultras in the <strong>Curva Nord</strong>, Milan’s in the <strong>Curva Sud</strong>. Same seats they sit in every other week, just facing their rivals across the pitch.</p>
+<p>In Indonesia we know rivalries. But imagine your biggest rival also being your landlord’s other tenant. That is the Derby della Madonnina.</p>
+
+<h2>Get there early for the choreography</h2>
+<p>If you remember one tip from this post, make it this one: <strong>be in your seat well before kick-off</strong>. Both curvas prepare huge choreographies, thousands of cards and banners that turn a whole end of the stadium into one picture. It lasts a few minutes. If you are still queuing for a panini, you miss it. I will be the annoying tour leader hurrying everyone in.</p>
+
+<h2>What we do in Milan</h2>
+<ul>
+  <li><strong>A pre-derby podcast special, recorded in Milan.</strong> We do it there, with the city buzzing. If you are on the trip, you are in the room.</li>
+  <li><strong>San Siro and Duomo tour.</strong> The stadium before it fills up, and the cathedral the derby is named after. “Madonnina” is the little golden statue of the Virgin Mary on top of the Duomo.</li>
+  <li><strong>Choreography, kick-off, final whistle.</strong> Then the long walk out with 70,000-odd people, half of them very happy.</li>
+</ul>
+
+<h2>About the date</h2>
+<p>Serie A sets exact dates and kick-off times only a few weeks ahead, because of TV schedules. So right now the derby is set for the <strong>weekend of 14–15 February 2027</strong>. We plan the trip around that weekend and keep everyone updated the moment the league confirms it.</p>
+
+<h2>Practical bits</h2>
+<p>February in Milan is cold and often grey. Layers, a proper jacket, and a scarf, even if it is not in club colours. You will need a <strong>Schengen visa</strong>. I put everything about visas, tickets and costs in one place: <a href="/journal/european-football-trip-from-indonesia-tickets-visa-cost">watching football in Europe from Indonesia</a>.</p>
+<p>And yes, you can come even if you support neither club. Plenty of people on our trips are neutral. By the end of the night, nobody is neutral.</p>
+`,
+      trip: {
+        comp: 'Serie A · Derby della Madonnina',
+        date: '14–15 Feb 2027',
+        name: 'Inter vs AC Milan',
+        venue: 'Stadio San Siro, Milan',
+        price: 'From Rp 39,000,000 per person',
+        wa: 'Hi Avi, I want to book the Inter vs AC Milan derby trip (Feb 2027).',
+      },
+      faq: [
+        { q: 'When is the Milan derby in 2027?', a: 'The Derby della Madonnina is scheduled for the weekend of 14–15 February 2027 at San Siro. Serie A confirms the exact date and kick-off a few weeks ahead.' },
+        { q: 'How much is the Kemal Sports Milan derby trip?', a: 'It starts from Rp 39,000,000 per person and includes the match, a San Siro and Duomo tour, and a pre-derby podcast special recorded in Milan.' },
+        { q: 'Where do Inter and Milan fans sit at San Siro?', a: 'Inter’s ultras are in the Curva Nord and Milan’s are in the Curva Sud. Both prepare choreographies before kick-off.' },
+        { q: 'Do I need to support Inter or Milan to join?', a: 'No. Many people on our trips are neutral fans who just want to see the derby live.' },
+        { q: 'Do I need a visa for Italy?', a: 'Yes, Indonesian passport holders need a Schengen visa. Apply up to six months and no later than 15 days before travel.' },
+      ],
+      signoff: 'Forza whoever you like. See you at San Siro. Kemal',
+    },
+    id: {
+      slug: 'derby-della-madonnina-inter-vs-milan',
+      category: 'Panduan hari pertandingan',
+      short: 'Inter vs AC Milan',
+      title: 'Inter vs AC Milan: kenapa Derby della Madonnina wajib ditonton langsung minimal sekali seumur hidup',
+      seoTitle: 'Trip Derby Inter vs AC Milan 2027 dari Indonesia | Kemal Sports',
+      description:
+        'Derby della Madonnina di San Siro, akhir pekan 14–15 Februari 2027. Kemal cerita soal koreografi, derby yang membelah Milan jadi dua, dan isi trip kami dari Indonesia.',
+      dek: 'Satu kota, satu stadion, dua klub, dan dua curva yang saling adu suara. Ini laga yang selalu aku sarankan ditonton duluan di Italia.',
+      imageAlt: 'Ilustrasi: koreografi raksasa fans menutupi satu sisi stadion besar dengan lampu menyala sebelum kick-off',
+      caption: 'Koreografi sebelum kick-off di derby besar Italia. Ilustrasi.',
+      answer:
+        'Derby della Madonnina antara Inter dan AC Milan dijadwalkan pada <strong>akhir pekan 14–15 Februari 2027</strong> di Stadio San Siro, Milan. Tanggal pasti dan jam kick-off dikonfirmasi Serie A menjelang hari pertandingan. Trip kami dari Indonesia <strong>mulai dari Rp 39.000.000 per orang</strong>, termasuk podcast spesial jelang derby yang direkam di Milan, tur San Siro dan Duomo, serta pertandingannya.',
+      body: `
+<p>Banyak yang tanya ke aku: kalau cuma bisa nonton satu laga sepak bola secara langsung seumur hidup, pilih yang mana? Jawabanku selalu sama: derby Milan.</p>
+<p>Bukan karena sepak bolanya selalu cantik. Kadang cuma 1–0 yang tegang. Tapi nggak ada tempat lain di mana dua klub besar berbagi satu stadion, satu kota dan puluhan tahun sejarah, lalu ketemu dua kali semusim untuk menentukan siapa yang “punya” kota itu enam bulan ke depan.</p>
+
+<h2>Satu stadion, dua rumah</h2>
+<p>Inter dan AC Milan sama-sama main di San Siro. Saat derby, stadionnya terbelah: ultras Inter di <strong>Curva Nord</strong>, ultras Milan di <strong>Curva Sud</strong>. Kursi yang sama dengan minggu-minggu biasa, cuma sekarang berhadapan dengan rivalnya di seberang lapangan.</p>
+<p>Di Indonesia kita paham soal rivalitas. Tapi bayangkan rival terbesarmu juga ngontrak di rumah yang sama. Itulah Derby della Madonnina.</p>
+
+<h2>Datang lebih awal demi koreografi</h2>
+<p>Kalau cuma ingat satu tips dari tulisan ini, ingat yang ini: <strong>sudah duduk jauh sebelum kick-off</strong>. Kedua curva menyiapkan koreografi raksasa, ribuan kartu dan spanduk yang mengubah satu sisi stadion jadi satu gambar. Cuma beberapa menit. Kalau kamu masih antre beli panini, lewat. Aku bakal jadi tour leader yang bawel nyuruh semua masuk.</p>
+
+<h2>Yang kita lakukan di Milan</h2>
+<ul>
+  <li><strong>Podcast spesial jelang derby, direkam di Milan.</strong> Kita rekam di sana, saat kota lagi ramai-ramainya. Kalau kamu ikut trip, kamu ada di ruangan itu.</li>
+  <li><strong>Tur San Siro dan Duomo.</strong> Stadionnya sebelum penuh, dan katedral yang jadi asal nama derby ini. “Madonnina” adalah patung emas kecil Bunda Maria di puncak Duomo.</li>
+  <li><strong>Koreografi, kick-off, peluit akhir.</strong> Lalu jalan keluar bareng puluhan ribu orang, setengahnya lagi senang banget.</li>
+</ul>
+
+<h2>Soal tanggal</h2>
+<p>Serie A baru menetapkan tanggal dan jam kick-off pasti beberapa minggu sebelumnya, karena jadwal siaran TV. Jadi saat ini derby dijadwalkan pada <strong>akhir pekan 14–15 Februari 2027</strong>. Kami susun trip di sekitar akhir pekan itu dan langsung kabari semua peserta begitu liga mengonfirmasi.</p>
+
+<h2>Hal-hal praktis</h2>
+<p>Februari di Milan dingin dan sering mendung. Bawa baju berlapis, jaket yang layak dan syal, meski bukan warna klub. Kamu butuh <strong>visa Schengen</strong>. Semua soal visa, tiket dan biaya aku kumpulkan di sini: <a href="/id/jurnal/nonton-bola-di-eropa-dari-indonesia">nonton bola di Eropa dari Indonesia</a>.</p>
+<p>Dan ya, kamu tetap bisa ikut meski bukan fans keduanya. Banyak peserta trip kami netral. Tapi di akhir malam, nggak ada yang netral lagi.</p>
+`,
+      trip: {
+        comp: 'Serie A · Derby della Madonnina',
+        date: '14–15 Feb 2027',
+        name: 'Inter vs AC Milan',
+        venue: 'Stadio San Siro, Milan',
+        price: 'Mulai dari Rp 39.000.000 per orang',
+        wa: 'Halo Avi, saya mau booking trip derby Inter vs AC Milan (Feb 2027).',
+      },
+      faq: [
+        { q: 'Kapan derby Milan 2027?', a: 'Derby della Madonnina dijadwalkan akhir pekan 14–15 Februari 2027 di San Siro. Tanggal pasti dan jam kick-off dikonfirmasi Serie A beberapa minggu sebelumnya.' },
+        { q: 'Berapa harga trip derby Milan Kemal Sports?', a: 'Mulai dari Rp 39.000.000 per orang, termasuk pertandingan, tur San Siro dan Duomo, serta podcast spesial jelang derby di Milan.' },
+        { q: 'Di mana fans Inter dan Milan duduk di San Siro?', a: 'Ultras Inter di Curva Nord dan ultras Milan di Curva Sud. Keduanya menyiapkan koreografi sebelum kick-off.' },
+        { q: 'Harus fans Inter atau Milan untuk ikut?', a: 'Nggak. Banyak peserta kami fans netral yang cuma ingin merasakan derby secara langsung.' },
+        { q: 'Butuh visa untuk ke Italia?', a: 'Ya, pemegang paspor Indonesia butuh visa Schengen. Ajukan paling cepat enam bulan dan paling lambat 15 hari sebelum berangkat.' },
+      ],
+      signoff: 'Forza siapa pun jagoanmu. Sampai ketemu di San Siro. Kemal',
+    },
+  },
+
+  {
+    key: 'tickets-visa-cost',
+    published: '2026-11-27',
+    updated: '2026-11-27',
+    image: { src: '/img/trip-airport.jpg', width: 1000, height: 750 },
+    en: {
+      slug: 'european-football-trip-from-indonesia-tickets-visa-cost',
+      category: 'Fan questions',
+      short: 'Tickets, visa and cost',
+      title: 'Watching football in Europe from Indonesia: tickets, visa and what it really costs',
+      seoTitle: 'Football Trip to Europe from Indonesia: Tickets, Schengen Visa & Cost',
+      description:
+        'How Indonesian fans get Champions League and Serie A tickets, how the Schengen visa works for a football trip, and what a European match trip really costs. Straight answers from Kemal.',
+      dek: 'The three questions I get in my DMs every single week, answered properly in one place.',
+      imageAlt: 'Kemal Palevi and travellers at the airport on departure day',
+      caption: 'Departure day with the Kemal Sports squad.',
+      answer:
+        'To watch a match in Europe from Indonesia you need three things: a <strong>genuine ticket</strong> from the club or an official seller, a <strong>Schengen visa</strong> for countries like Italy and Spain (apply up to six months and at least 15 days before travel), and a budget for flights, a place to stay and getting around. A hosted Kemal Sports trip bundles all of it, <strong>from Rp 32,500,000 per person</strong>, and can be paid in stages.',
+      body: `
+<p>Every week someone messages me some version of: “Bang, I want to watch my team in Europe. Where do I even start?” Fair question. It looks complicated from Jakarta. It is less complicated than it looks, but there are a few ways to get burned. So here is everything in one place.</p>
+
+<h2>1. Tickets: the part where people get scammed</h2>
+<p>For Champions League nights and big Serie A games, clubs sell to their members and season-ticket holders first. By the time general sale opens, a lot is already gone. That gap is where the fake sellers live: Instagram accounts, “friend of a friend” offers, screenshots of tickets that do not exist.</p>
+<p>My rules are simple:</p>
+<ul>
+  <li>Buy from the <strong>club’s official ticket office</strong> or an <strong>official, authorised seller</strong>. Nothing else.</li>
+  <li>Many Italian clubs put the buyer’s name on the ticket and check it against your passport at the gate. A ticket in someone else’s name can get you turned away.</li>
+  <li>If the price looks too good, or the seller wants a bank transfer to a personal account, walk away.</li>
+</ul>
+<p>On our trips, once your deposit is in, <strong>we buy your ticket for you</strong>. You do not have to fight the ticket website at 3am Jakarta time.</p>
+
+<h2>2. The Schengen visa, step by step</h2>
+<p>Italy and Spain are both in the Schengen area, so one Schengen visa covers both. A few things that trip people up:</p>
+<ul>
+  <li><strong>Where to apply:</strong> at the country where you spend the most nights. If it is equal, the country you enter first.</li>
+  <li><strong>When:</strong> you can apply up to <strong>six months</strong> before travel, and no later than <strong>15 days</strong> before. Standard processing is about 15 days, but it can take longer in busy season. Do not leave it to the last month.</li>
+  <li><strong>Passport:</strong> valid for at least three months after you leave Europe, issued in the last ten years, with at least two blank pages.</li>
+  <li><strong>Travel insurance</strong> covering at least €30,000 of medical costs for the whole trip.</li>
+  <li><strong>Proof you will come home and can pay:</strong> recent bank statements, a letter from your employer or business documents, plus your flight and accommodation booking.</li>
+  <li><strong>Fee:</strong> €90 for adults, plus the service fee at the visa application centre.</li>
+</ul>
+<p>When you travel with us, we give you the trip documents the embassy wants to see, like the itinerary and accommodation booking, and help you check your file before you submit.</p>
+
+<h2>3. What it really costs</h2>
+<p>I will not pretend a European football trip is cheap. The big costs are the flight, the ticket, and where you sleep. Then food, trains, and the scarf you swear you will not buy and then buy.</p>
+<p>Our 2027 football trips start from:</p>
+<ul>
+  <li><a href="/journal/como-vs-psg-champions-league-trip">Como vs PSG</a>, 20 Jan 2027: from Rp 44,000,000</li>
+  <li>FC Barcelona vs Como, 27 Jan 2027: from Rp 32,500,000</li>
+  <li><a href="/journal/inter-vs-ac-milan-derby-della-madonnina-trip">Inter vs AC Milan</a>, 14–15 Feb 2027: from Rp 39,000,000</li>
+</ul>
+<p>That includes the match ticket, flights, accommodation and a tour leader. Visa fees and some meals are on you.</p>
+
+<h2>4. You do not have to pay it all at once</h2>
+<p>Every trip can be paid in stages. You can put down <strong>80%</strong>, <strong>50%</strong> or <strong>30%</strong> as a deposit and pay the rest in instalments before departure. If none of that fits, message us and we will work out something that does.</p>
+
+<h2>My honest advice</h2>
+<p>Go with people. Football in a stadium full of strangers is great. Football with a group you have been eating and joking with all week is better. And pack for the weather, not for the photos. January and February in Italy are cold.</p>
+`,
+      trip: {
+        comp: 'Kemal Sports Travel · 2027',
+        date: 'Jan – Feb 2027',
+        name: 'Three European football trips',
+        venue: 'Como · Barcelona · Milan',
+        price: 'From Rp 32,500,000 per person',
+        wa: 'Hi Avi, I want to ask about the 2027 European football trips.',
+      },
+      faq: [
+        { q: 'How do Indonesians get Champions League tickets?', a: 'Buy only from the club’s official ticket office or an authorised seller. Big matches sell to members first, so general sale is limited. On a Kemal Sports trip, we buy your ticket once your deposit is paid.' },
+        { q: 'When should I apply for a Schengen visa for a football trip?', a: 'You can apply up to six months before travel and no later than 15 days before. Apply early, because processing can take longer in busy periods.' },
+        { q: 'How much does the Schengen visa cost?', a: 'The visa fee is €90 for adults, plus a service fee at the visa application centre.' },
+        { q: 'How much does a football trip to Europe cost from Indonesia?', a: 'Kemal Sports 2027 football trips start from Rp 32,500,000 per person, including the match ticket, flights, accommodation and a tour leader.' },
+        { q: 'Can I pay a football trip in instalments?', a: 'Yes. Pay an 80%, 50% or 30% deposit and the rest in stages before departure, or ask for a custom plan.' },
+      ],
+      signoff: 'Any other question, just message us. Kemal',
+    },
+    id: {
+      slug: 'nonton-bola-di-eropa-dari-indonesia',
+      category: 'Pertanyaan fans',
+      short: 'Tiket, visa dan biaya',
+      title: 'Nonton bola di Eropa dari Indonesia: tiket, visa dan biaya sebenarnya',
+      seoTitle: 'Nonton Bola di Eropa dari Indonesia: Tiket, Visa Schengen & Biaya',
+      description:
+        'Cara fans Indonesia dapat tiket Liga Champions dan Serie A, cara kerja visa Schengen untuk trip bola, dan berapa biaya sebenarnya. Jawaban langsung dari Kemal.',
+      dek: 'Tiga pertanyaan yang masuk ke DM aku setiap minggu, dijawab tuntas di satu tempat.',
+      imageAlt: 'Kemal Palevi dan peserta trip di bandara saat hari keberangkatan',
+      caption: 'Hari keberangkatan bareng rombongan Kemal Sports.',
+      answer:
+        'Untuk nonton bola di Eropa dari Indonesia kamu butuh tiga hal: <strong>tiket asli</strong> dari klub atau penjual resmi, <strong>visa Schengen</strong> untuk negara seperti Italia dan Spanyol (ajukan paling cepat enam bulan dan paling lambat 15 hari sebelum berangkat), dan budget untuk pesawat, penginapan dan transportasi. Trip Kemal Sports sudah mencakup semuanya, <strong>mulai dari Rp 32.500.000 per orang</strong>, dan bisa dicicil.',
+      body: `
+<p>Tiap minggu ada yang chat aku dengan pertanyaan yang mirip: “Bang, aku pengen nonton tim kesayanganku di Eropa. Mulainya dari mana?” Pertanyaan yang wajar. Dari Jakarta kelihatannya ribet. Aslinya nggak seribet itu, tapi ada beberapa jebakan. Jadi ini semuanya di satu tempat.</p>
+
+<h2>1. Tiket: bagian yang paling sering kena tipu</h2>
+<p>Untuk malam Liga Champions dan laga besar Serie A, klub menjual tiket ke member dan pemegang tiket musiman duluan. Pas penjualan umum dibuka, banyak yang sudah habis. Celah itulah tempat penjual palsu beraksi: akun Instagram, tawaran “temannya teman”, screenshot tiket yang nggak pernah ada.</p>
+<p>Aturanku sederhana:</p>
+<ul>
+  <li>Beli dari <strong>loket tiket resmi klub</strong> atau <strong>penjual resmi yang ditunjuk</strong>. Selain itu, jangan.</li>
+  <li>Banyak klub Italia mencantumkan nama pembeli di tiket dan mencocokkannya dengan paspor di pintu masuk. Tiket atas nama orang lain bisa bikin kamu ditolak masuk.</li>
+  <li>Kalau harganya terlalu murah, atau penjual minta transfer ke rekening pribadi, tinggalkan.</li>
+</ul>
+<p>Di trip kami, begitu DP masuk, <strong>kami yang belikan tiketmu</strong>. Kamu nggak perlu begadang rebutan tiket jam 3 pagi waktu Jakarta.</p>
+
+<h2>2. Visa Schengen, langkah demi langkah</h2>
+<p>Italia dan Spanyol sama-sama negara Schengen, jadi satu visa Schengen berlaku untuk keduanya. Beberapa hal yang sering bikin orang salah langkah:</p>
+<ul>
+  <li><strong>Di mana mengajukan:</strong> di negara tempat kamu menginap paling lama. Kalau sama, di negara yang pertama kamu masuki.</li>
+  <li><strong>Kapan:</strong> paling cepat <strong>enam bulan</strong> dan paling lambat <strong>15 hari</strong> sebelum berangkat. Proses standarnya sekitar 15 hari, tapi bisa lebih lama di musim ramai. Jangan tunggu bulan terakhir.</li>
+  <li><strong>Paspor:</strong> masih berlaku minimal tiga bulan setelah kamu meninggalkan Eropa, diterbitkan dalam sepuluh tahun terakhir, dengan minimal dua halaman kosong.</li>
+  <li><strong>Asuransi perjalanan</strong> dengan pertanggungan medis minimal €30.000 selama perjalanan.</li>
+  <li><strong>Bukti kamu akan pulang dan mampu membiayai perjalanan:</strong> rekening koran terbaru, surat keterangan kerja atau dokumen usaha, plus booking pesawat dan penginapan.</li>
+  <li><strong>Biaya:</strong> €90 untuk dewasa, ditambah biaya layanan di pusat pengajuan visa.</li>
+</ul>
+<p>Kalau ikut trip kami, kami berikan dokumen trip yang diminta kedutaan, seperti itinerary dan bukti akomodasi, dan bantu cek berkasmu sebelum diajukan.</p>
+
+<h2>3. Biaya sebenarnya</h2>
+<p>Aku nggak akan pura-pura trip bola ke Eropa itu murah. Biaya terbesar ada di pesawat, tiket dan penginapan. Lalu makan, kereta, dan syal yang kamu janji nggak akan beli tapi akhirnya beli juga.</p>
+<p>Trip sepak bola kami di 2027 mulai dari:</p>
+<ul>
+  <li><a href="/id/jurnal/como-vs-psg-liga-champions">Como vs PSG</a>, 20 Jan 2027: mulai Rp 44.000.000</li>
+  <li>FC Barcelona vs Como, 27 Jan 2027: mulai Rp 32.500.000</li>
+  <li><a href="/id/jurnal/derby-della-madonnina-inter-vs-milan">Inter vs AC Milan</a>, 14–15 Feb 2027: mulai Rp 39.000.000</li>
+</ul>
+<p>Sudah termasuk tiket pertandingan, pesawat, akomodasi dan tour leader. Biaya visa dan sebagian makan ditanggung sendiri.</p>
+
+<h2>4. Nggak harus bayar sekaligus</h2>
+<p>Semua trip bisa dibayar bertahap. Kamu bisa bayar DP <strong>80%</strong>, <strong>50%</strong> atau <strong>30%</strong> lalu lunasi sisanya dengan cicilan sebelum berangkat. Kalau nggak ada yang cocok, chat kami dan kita cari skema yang pas.</p>
+
+<h2>Saran jujur dari aku</h2>
+<p>Berangkatlah bareng orang lain. Nonton bola di stadion penuh orang asing itu seru. Nonton bola bareng rombongan yang seminggu ini makan dan bercanda bareng kamu, jauh lebih seru. Dan siapkan baju untuk cuacanya, bukan untuk fotonya. Januari dan Februari di Italia itu dingin.</p>
+`,
+      trip: {
+        comp: 'Kemal Sports Travel · 2027',
+        date: 'Jan – Feb 2027',
+        name: 'Tiga trip sepak bola Eropa',
+        venue: 'Como · Barcelona · Milan',
+        price: 'Mulai dari Rp 32.500.000 per orang',
+        wa: 'Halo Avi, saya mau tanya soal trip sepak bola Eropa 2027.',
+      },
+      faq: [
+        { q: 'Bagaimana cara orang Indonesia dapat tiket Liga Champions?', a: 'Beli hanya dari loket tiket resmi klub atau penjual resmi. Laga besar dijual ke member duluan, jadi penjualan umum terbatas. Di trip Kemal Sports, kami belikan tiketmu setelah DP dibayar.' },
+        { q: 'Kapan sebaiknya mengajukan visa Schengen untuk trip bola?', a: 'Paling cepat enam bulan dan paling lambat 15 hari sebelum berangkat. Ajukan lebih awal karena proses bisa lebih lama di musim ramai.' },
+        { q: 'Berapa biaya visa Schengen?', a: 'Biaya visa €90 untuk dewasa, ditambah biaya layanan di pusat pengajuan visa.' },
+        { q: 'Berapa biaya trip nonton bola ke Eropa dari Indonesia?', a: 'Trip sepak bola Kemal Sports 2027 mulai dari Rp 32.500.000 per orang, termasuk tiket pertandingan, pesawat, akomodasi dan tour leader.' },
+        { q: 'Bisa cicil trip bola?', a: 'Bisa. Bayar DP 80%, 50% atau 30% lalu lunasi bertahap sebelum berangkat, atau minta skema khusus.' },
+      ],
+      signoff: 'Ada pertanyaan lain? Chat aja kami. Kemal',
+    },
+  },
+
+  {
+    key: 'monza-f1-2026',
+    published: '2026-11-27',
+    updated: '2026-11-27',
+    image: { src: '/img/trip-monza.jpg', width: 750, height: 1000 },
+    en: {
+      slug: 'monza-italian-grand-prix-2026-trip-diary',
+      category: 'Trip diary · F1',
+      short: 'Monza F1 2026',
+      title: 'Monza 2026: our Italian Grand Prix weekend with the tifosi',
+      seoTitle: 'Italian Grand Prix Monza 2026 Trip Diary from Indonesia | Kemal Sports',
+      description:
+        'Kemal’s diary from the 2026 Italian Grand Prix at Monza: the tifosi, the track invasion, getting there from Milan, and what to know before you watch F1 at Monza from Indonesia.',
+      dek: 'The Temple of Speed, a sea of red, and a group of Indonesians with a flag in the middle of it. This is what Monza is like when you are actually there.',
+      imageAlt: 'Kemal Sports fans with the Indonesian flag at the Italian Grand Prix, Monza',
+      caption: 'Our flag at the Italian Grand Prix, Monza, 2026.',
+      answer:
+        'The 2026 Italian Grand Prix ran on the <strong>weekend of 4–6 September 2026</strong> at the Autodromo Nazionale Monza, about 20 km north of Milan. It is the fastest circuit on the F1 calendar and the home race of Ferrari’s fans, the tifosi. We took a Kemal Sports group from Indonesia, flying into Milan and going to the circuit by train each day.',
+      body: `
+<p>I have watched a lot of Formula 1 on a laptop at 2am Jakarta time. Nothing prepares you for the noise at Monza. You do not hear the cars come past. You feel them in your chest.</p>
+
+<h2>Why Monza is different</h2>
+<p>Monza is called the <strong>Temple of Speed</strong> for a reason. It is mostly long straights, so the cars run with very little wing and hit the highest speeds of the year. The circuit sits inside a huge royal park, so between sessions you are walking under trees, which is a very strange feeling at an F1 race.</p>
+<p>And then there are the tifosi. Ferrari fans treat this race like a home match. Red shirts, red flags, red everything. Even if you support another team, you get carried along by it.</p>
+
+<h2>The track invasion</h2>
+<p>This is the moment I tell everyone about. After the chequered flag, the marshals open the fences and <strong>fans walk onto the main straight</strong> to stand under the podium. Thousands of people on the actual track. We were in that crowd with our Indonesian flag, and people kept asking where we were from. That is the photo at the top of this page.</p>
+<p>Tip: if you want to join it, be close to the main straight before the race ends. It fills up fast.</p>
+
+<h2>Getting there from Milan</h2>
+<p>Most people stay in Milan and take the train to Monza, then walk or take a shuttle bus to the circuit. On race day the trains are packed, so leave early. On our trip we move as one group, so nobody gets lost in the crowd.</p>
+
+<h2>What I would tell a first-timer</h2>
+<ul>
+  <li><strong>Grandstand or general admission?</strong> A grandstand seat gives you a fixed spot and a view of a big screen. General admission is cheaper but you spend a lot of time looking for a gap in the fence.</li>
+  <li><strong>September is still hot.</strong> Hat, sunscreen, water. Then a light jacket for the evening.</li>
+  <li><strong>Visa.</strong> Italy needs a Schengen visa for Indonesian passport holders. My full guide is here: <a href="/journal/european-football-trip-from-indonesia-tickets-visa-cost">tickets, visa and cost for Europe</a>.</li>
+  <li><strong>Earplugs.</strong> Seriously.</li>
+</ul>
+
+<h2>Want to come next time?</h2>
+<p>We talk about every race on <strong>Podcast F1</strong> on YouTube, and we run F1 trips when the calendar lines up. If you want to be on the next Monza trip, message us and we will tell you first.</p>
+`,
+      trip: {
+        comp: 'Formula 1 · Italian Grand Prix',
+        date: '4–6 Sep 2026',
+        name: 'Monza F1 trip',
+        venue: 'Autodromo Nazionale Monza, Italy',
+        price: null,
+        wa: 'Hi Avi, I want to join the next Kemal Sports F1 trip to Monza.',
+      },
+      faq: [
+        { q: 'When was the 2026 Italian Grand Prix?', a: 'The 2026 Italian Grand Prix was held on the weekend of 4–6 September 2026 at the Autodromo Nazionale Monza in Italy.' },
+        { q: 'How do you get to Monza circuit from Milan?', a: 'Take a train from Milan to Monza, then walk or take a shuttle bus to the circuit. Leave early on race day because trains get very full.' },
+        { q: 'Can fans go on the track after the race at Monza?', a: 'Yes. After the race, marshals open the fences and fans walk onto the main straight to watch the podium ceremony.' },
+        { q: 'Do Indonesians need a visa to watch F1 at Monza?', a: 'Yes. Indonesian passport holders need a Schengen visa for Italy. Apply up to six months and no later than 15 days before travel.' },
+        { q: 'Does Kemal Sports run F1 trips?', a: 'Yes. Kemal Sports runs hosted F1 trips from Indonesia. Message the team on WhatsApp to hear about the next one first.' },
+      ],
+      signoff: 'Forza whoever you like. Kemal',
+    },
+    id: {
+      slug: 'trip-f1-monza-2026',
+      category: 'Catatan trip · F1',
+      short: 'F1 Monza 2026',
+      title: 'Monza 2026: akhir pekan Grand Prix Italia bareng para tifosi',
+      seoTitle: 'Catatan Trip F1 GP Italia Monza 2026 dari Indonesia | Kemal Sports',
+      description:
+        'Catatan Kemal dari Grand Prix Italia 2026 di Monza: para tifosi, momen fans turun ke lintasan, cara ke sirkuit dari Milan, dan yang perlu kamu tahu sebelum nonton F1 di Monza dari Indonesia.',
+      dek: 'Temple of Speed, lautan merah, dan rombongan orang Indonesia bawa bendera di tengahnya. Begini rasanya Monza kalau kamu benar-benar ada di sana.',
+      imageAlt: 'Fans Kemal Sports dengan bendera Indonesia di Grand Prix Italia, Monza',
+      caption: 'Bendera kita di Grand Prix Italia, Monza, 2026.',
+      answer:
+        'Grand Prix Italia 2026 digelar <strong>akhir pekan 4–6 September 2026</strong> di Autodromo Nazionale Monza, sekitar 20 km di utara Milan. Ini sirkuit tercepat di kalender F1 dan balapan kandang para fans Ferrari, para tifosi. Kami membawa rombongan Kemal Sports dari Indonesia, terbang ke Milan dan naik kereta ke sirkuit setiap hari.',
+      body: `
+<p>Aku sudah sering nonton Formula 1 lewat laptop jam 2 pagi waktu Jakarta. Tapi nggak ada yang bisa menyiapkan kamu untuk suara di Monza. Kamu bukan cuma dengar mobilnya lewat. Kamu merasakannya di dada.</p>
+
+<h2>Kenapa Monza beda</h2>
+<p>Monza dijuluki <strong>Temple of Speed</strong> bukan tanpa alasan. Isinya kebanyakan trek lurus panjang, jadi mobil pakai sayap setipis mungkin dan mencapai kecepatan tertinggi sepanjang musim. Sirkuitnya ada di dalam taman kerajaan yang luas, jadi di sela sesi kamu jalan di bawah pepohonan. Aneh rasanya di balapan F1.</p>
+<p>Lalu ada para tifosi. Fans Ferrari menganggap balapan ini seperti laga kandang. Baju merah, bendera merah, semuanya merah. Walaupun kamu dukung tim lain, kamu pasti ikut terbawa.</p>
+
+<h2>Turun ke lintasan</h2>
+<p>Ini momen yang selalu aku ceritakan. Setelah bendera finis, marshal membuka pagar dan <strong>fans berjalan ke trek lurus utama</strong> untuk berdiri di bawah podium. Ribuan orang di lintasan asli. Kami ada di kerumunan itu dengan bendera Indonesia, dan banyak yang tanya kami dari mana. Itu foto di bagian atas halaman ini.</p>
+<p>Tips: kalau mau ikut, sudah dekat trek lurus utama sebelum balapan selesai. Cepat penuh.</p>
+
+<h2>Cara ke sana dari Milan</h2>
+<p>Kebanyakan orang menginap di Milan lalu naik kereta ke Monza, kemudian jalan kaki atau naik bus shuttle ke sirkuit. Di hari balapan keretanya penuh sesak, jadi berangkat pagi. Di trip kami, kita bergerak satu rombongan, jadi nggak ada yang nyasar di keramaian.</p>
+
+<h2>Saran untuk yang pertama kali</h2>
+<ul>
+  <li><strong>Tribun atau general admission?</strong> Kursi tribun memberi tempat tetap dan pandangan ke layar besar. General admission lebih murah, tapi kamu bakal banyak waktu cari celah di pagar.</li>
+  <li><strong>September masih panas.</strong> Topi, sunscreen, air. Lalu jaket tipis untuk malam.</li>
+  <li><strong>Visa.</strong> Italia butuh visa Schengen untuk paspor Indonesia. Panduan lengkapku di sini: <a href="/id/jurnal/nonton-bola-di-eropa-dari-indonesia">tiket, visa dan biaya ke Eropa</a>.</li>
+  <li><strong>Penyumbat telinga.</strong> Serius.</li>
+</ul>
+
+<h2>Mau ikut tahun depan?</h2>
+<p>Kami bahas setiap balapan di <strong>Podcast F1</strong> di YouTube, dan kami buka trip F1 saat kalendernya pas. Kalau mau ikut trip Monza berikutnya, chat kami dan kamu yang dikabari duluan.</p>
+`,
+      trip: {
+        comp: 'Formula 1 · Grand Prix Italia',
+        date: '4–6 Sep 2026',
+        name: 'Trip F1 Monza',
+        venue: 'Autodromo Nazionale Monza, Italia',
+        price: null,
+        wa: 'Halo Avi, saya mau ikut trip F1 Kemal Sports berikutnya ke Monza.',
+      },
+      faq: [
+        { q: 'Kapan Grand Prix Italia 2026?', a: 'Grand Prix Italia 2026 digelar akhir pekan 4–6 September 2026 di Autodromo Nazionale Monza, Italia.' },
+        { q: 'Bagaimana cara ke sirkuit Monza dari Milan?', a: 'Naik kereta dari Milan ke Monza, lalu jalan kaki atau naik bus shuttle ke sirkuit. Berangkat pagi di hari balapan karena kereta sangat penuh.' },
+        { q: 'Apakah fans boleh turun ke lintasan setelah balapan di Monza?', a: 'Boleh. Setelah balapan, marshal membuka pagar dan fans berjalan ke trek lurus utama untuk menonton upacara podium.' },
+        { q: 'Apakah orang Indonesia butuh visa untuk nonton F1 di Monza?', a: 'Ya. Pemegang paspor Indonesia butuh visa Schengen untuk Italia. Ajukan paling cepat enam bulan dan paling lambat 15 hari sebelum berangkat.' },
+        { q: 'Apakah Kemal Sports punya trip F1?', a: 'Ya. Kemal Sports membuka trip F1 dari Indonesia. Chat tim kami di WhatsApp supaya dikabari duluan untuk trip berikutnya.' },
+      ],
+      signoff: 'Forza tim favoritmu. Kemal',
+    },
+  },
+
+  {
+    key: 'singapore-f1-2026',
+    published: '2026-11-27',
+    updated: '2026-11-27',
+    image: { src: '/img/trip-singapore.jpg', width: 800, height: 1000 },
+    en: {
+      slug: 'singapore-grand-prix-2026-night-race-trip-diary',
+      category: 'Trip diary · F1',
+      short: 'Singapore F1 2026',
+      title: 'Singapore 2026: the night race that is closer to Jakarta than you think',
+      seoTitle: 'Singapore Grand Prix 2026 Trip Diary: F1 Night Race from Indonesia | Kemal Sports',
+      description:
+        'Kemal’s diary from the 2026 Singapore Grand Prix at Marina Bay: the night race, the heat, getting around, and why it is the easiest F1 trip for Indonesian fans.',
+      dek: 'A street circuit lit up in the middle of a city, a short flight from home, and no visa needed. If you have never been to an F1 race, start here.',
+      imageAlt: 'Kemal Palevi and fans at the Singapore Grand Prix at night',
+      caption: 'Race night at Marina Bay, Singapore, 2026.',
+      answer:
+        'The 2026 Singapore Grand Prix ran on the <strong>weekend of 9–11 October 2026</strong> at the Marina Bay Street Circuit. It is Formula 1’s original night race, held on city streets under floodlights. For Indonesian fans it is the easiest F1 race to reach: a short flight from Jakarta and <strong>no visa needed</strong> for Indonesian passport holders on a short visit.',
+      body: `
+<p>Every time someone tells me “F1 is too far and too expensive”, I tell them about Singapore. You can leave Jakarta in the morning and be at the circuit that evening.</p>
+
+<h2>A race in the middle of a city</h2>
+<p>The Marina Bay circuit runs on real city roads, past the skyscrapers and the bay. The race happens at night under floodlights, so the cars look like they are glowing. Standing by the fence with the city lights behind the track is one of the best views in the sport.</p>
+<p>It is also one of the hardest races for the drivers. Lots of slow corners, walls everywhere, and the heat stays high even at night. You can see them sweating on the podium.</p>
+
+<h2>The heat is real</h2>
+<p>We are from Indonesia, so we think we can handle humidity. Then you walk around a circuit for eight hours. Drink water before you are thirsty, wear light clothes, and find the air-conditioned spots around the circuit for a break.</p>
+
+<h2>Getting around</h2>
+<p>The circuit is right in the city, so the <strong>MRT</strong> is the easiest way in and out. Several stations are close to the gates. After the race everyone leaves at the same time, so we usually wait a bit, grab food, and let the crowd go first.</p>
+
+<h2>More than the race</h2>
+<p>Your ticket also gets you into the concerts and entertainment around the circuit, so the evening does not end with the chequered flag. And it is Singapore, so the food after is a big part of the weekend. On our trips, the group dinner after the race is where everyone becomes friends.</p>
+
+<h2>Practical bits for Indonesian fans</h2>
+<ul>
+  <li><strong>Visa:</strong> Indonesian passport holders do not need a visa for a short visit to Singapore. Check that your passport is valid for at least six months.</li>
+  <li><strong>Tickets:</strong> buy only from the official Singapore GP ticket channels or a trusted organiser. The good grandstands sell out early.</li>
+  <li><strong>Pack:</strong> light clothes, a small towel, a poncho in case of rain, and comfortable shoes.</li>
+</ul>
+
+<h2>Want to come?</h2>
+<p>If you want to be on our next Singapore trip, message us. We also break down every race on <strong>Podcast F1</strong> on YouTube. And if you want the full European experience, read my <a href="/journal/monza-italian-grand-prix-2026-trip-diary">Monza 2026 diary</a>.</p>
+`,
+      trip: {
+        comp: 'Formula 1 · Singapore Grand Prix',
+        date: '9–11 Oct 2026',
+        name: 'Singapore F1 trip',
+        venue: 'Marina Bay Street Circuit, Singapore',
+        price: null,
+        wa: 'Hi Avi, I want to join the next Kemal Sports F1 trip to Singapore.',
+      },
+      faq: [
+        { q: 'When was the 2026 Singapore Grand Prix?', a: 'The 2026 Singapore Grand Prix was held on the weekend of 9–11 October 2026 at the Marina Bay Street Circuit.' },
+        { q: 'Do Indonesians need a visa for the Singapore Grand Prix?', a: 'No. Indonesian passport holders can visit Singapore for a short stay without a visa. The passport should be valid for at least six months.' },
+        { q: 'How do you get to the Singapore F1 circuit?', a: 'The MRT is the easiest way. Several stations are close to the circuit gates in the Marina Bay area.' },
+        { q: 'Is the Singapore Grand Prix a night race?', a: 'Yes. It is held at night under floodlights on the streets around Marina Bay.' },
+        { q: 'Does Kemal Sports run trips to the Singapore Grand Prix?', a: 'Yes. Kemal Sports runs hosted F1 trips from Indonesia. Message the team on WhatsApp to hear about the next one first.' },
+      ],
+      signoff: 'See you under the lights. Kemal',
+    },
+    id: {
+      slug: 'trip-f1-singapura-2026',
+      category: 'Catatan trip · F1',
+      short: 'F1 Singapura 2026',
+      title: 'Singapura 2026: balapan malam yang lebih dekat dari Jakarta daripada yang kamu kira',
+      seoTitle: 'Catatan Trip F1 GP Singapura 2026: Balapan Malam dari Indonesia | Kemal Sports',
+      description:
+        'Catatan Kemal dari Grand Prix Singapura 2026 di Marina Bay: balapan malam, panasnya, cara berkeliling, dan kenapa ini trip F1 paling gampang untuk fans Indonesia.',
+      dek: 'Sirkuit jalan raya yang menyala di tengah kota, penerbangan singkat dari rumah, dan tanpa visa. Kalau belum pernah nonton F1 langsung, mulai dari sini.',
+      imageAlt: 'Kemal Palevi dan fans di Grand Prix Singapura pada malam hari',
+      caption: 'Malam balapan di Marina Bay, Singapura, 2026.',
+      answer:
+        'Grand Prix Singapura 2026 digelar <strong>akhir pekan 9–11 Oktober 2026</strong> di Marina Bay Street Circuit. Ini balapan malam pertama dalam sejarah Formula 1, digelar di jalan raya kota di bawah lampu sorot. Untuk fans Indonesia, ini balapan F1 paling gampang dijangkau: penerbangan singkat dari Jakarta dan <strong>tanpa visa</strong> untuk kunjungan singkat dengan paspor Indonesia.',
+      body: `
+<p>Setiap kali ada yang bilang “F1 itu jauh dan mahal”, aku ceritakan soal Singapura. Kamu bisa berangkat dari Jakarta pagi hari dan sudah di sirkuit sore harinya.</p>
+
+<h2>Balapan di tengah kota</h2>
+<p>Sirkuit Marina Bay memakai jalan raya kota yang asli, melewati gedung-gedung tinggi dan teluk. Balapannya malam hari di bawah lampu sorot, jadi mobil-mobilnya seperti menyala. Berdiri di pagar dengan lampu kota di belakang lintasan itu salah satu pemandangan terbaik di olahraga ini.</p>
+<p>Ini juga salah satu balapan terberat buat pembalap. Banyak tikungan lambat, tembok di mana-mana, dan panasnya tetap tinggi walau malam. Kamu bisa lihat mereka basah keringat di podium.</p>
+
+<h2>Panasnya beneran</h2>
+<p>Kita orang Indonesia, jadi merasa kuat dengan lembap. Lalu kamu keliling sirkuit delapan jam. Minum sebelum haus, pakai baju tipis, dan cari tempat ber-AC di sekitar sirkuit untuk istirahat.</p>
+
+<h2>Cara berkeliling</h2>
+<p>Sirkuitnya di tengah kota, jadi <strong>MRT</strong> paling gampang untuk keluar masuk. Beberapa stasiun dekat dengan gerbang. Selesai balapan semua orang pulang bersamaan, jadi biasanya kami tunggu sebentar, cari makan, dan biarkan kerumunan lewat dulu.</p>
+
+<h2>Bukan cuma balapan</h2>
+<p>Tiketmu juga berlaku untuk konser dan hiburan di sekitar sirkuit, jadi malamnya nggak selesai di bendera finis. Dan ini Singapura, jadi makan setelahnya bagian besar dari akhir pekan. Di trip kami, makan malam rombongan setelah balapan itu momen semua orang jadi akrab.</p>
+
+<h2>Hal praktis untuk fans Indonesia</h2>
+<ul>
+  <li><strong>Visa:</strong> pemegang paspor Indonesia tidak butuh visa untuk kunjungan singkat ke Singapura. Pastikan paspor masih berlaku minimal enam bulan.</li>
+  <li><strong>Tiket:</strong> beli hanya dari kanal tiket resmi Singapore GP atau penyelenggara terpercaya. Tribun yang bagus cepat habis.</li>
+  <li><strong>Bawa:</strong> baju tipis, handuk kecil, jas hujan ponco, dan sepatu nyaman.</li>
+</ul>
+
+<h2>Mau ikut?</h2>
+<p>Kalau mau ikut trip Singapura berikutnya, chat kami. Kami juga bahas setiap balapan di <strong>Podcast F1</strong> di YouTube. Dan kalau mau pengalaman Eropa, baca <a href="/id/jurnal/trip-f1-monza-2026">catatan Monza 2026</a> aku.</p>
+`,
+      trip: {
+        comp: 'Formula 1 · Grand Prix Singapura',
+        date: '9–11 Okt 2026',
+        name: 'Trip F1 Singapura',
+        venue: 'Marina Bay Street Circuit, Singapura',
+        price: null,
+        wa: 'Halo Avi, saya mau ikut trip F1 Kemal Sports berikutnya ke Singapura.',
+      },
+      faq: [
+        { q: 'Kapan Grand Prix Singapura 2026?', a: 'Grand Prix Singapura 2026 digelar akhir pekan 9–11 Oktober 2026 di Marina Bay Street Circuit.' },
+        { q: 'Apakah orang Indonesia butuh visa untuk nonton F1 di Singapura?', a: 'Tidak. Pemegang paspor Indonesia bisa berkunjung singkat ke Singapura tanpa visa. Paspor sebaiknya berlaku minimal enam bulan.' },
+        { q: 'Bagaimana cara ke sirkuit F1 Singapura?', a: 'MRT paling gampang. Beberapa stasiun dekat dengan gerbang sirkuit di kawasan Marina Bay.' },
+        { q: 'Apakah Grand Prix Singapura balapan malam?', a: 'Ya. Balapannya malam hari di bawah lampu sorot, di jalan raya sekitar Marina Bay.' },
+        { q: 'Apakah Kemal Sports punya trip ke Grand Prix Singapura?', a: 'Ya. Kemal Sports membuka trip F1 dari Indonesia. Chat tim kami di WhatsApp supaya dikabari duluan untuk trip berikutnya.' },
+      ],
+      signoff: 'Sampai ketemu di bawah lampu. Kemal',
+    },
+  },
+
+  {
+    key: 'sepang-2026',
+    published: '2026-11-27',
+    updated: '2026-11-27',
+    image: { src: '/img/trip-grandstand.jpg', width: 800, height: 1000 },
+    en: {
+      slug: 'sepang-circuit-malaysia-race-trip-diary',
+      category: 'Trip diary · Motorsport',
+      short: 'Sepang, Malaysia',
+      title: 'Sepang: the circuit next door, and why Indonesian fans should go',
+      seoTitle: 'Sepang International Circuit Trip from Indonesia: Race Weekend Guide | Kemal Sports',
+      description:
+        'Kemal on our race weekend trip to Sepang International Circuit in Malaysia: the grandstand, the heat and the rain, getting there from Kuala Lumpur, and its Formula 1 history.',
+      dek: 'One of the closest world-class circuits to Indonesia, with a grandstand that feels built for fans. Here is what our weekend at Sepang was like.',
+      imageAlt: 'Kemal Sports group with the Indonesian flag in a grandstand opposite the pit building',
+      caption: 'Our group in the main grandstand.',
+      answer:
+        '<strong>Sepang International Circuit</strong> is in Selangor, Malaysia, about 60 km south of Kuala Lumpur and right next to Kuala Lumpur International Airport. It hosted the <strong>Malaysian Formula 1 Grand Prix from 1999 to 2017</strong> and is still one of the best circuits in Asia to watch a race. For Indonesian fans it is a short flight, and <strong>no visa is needed</strong> for a short visit to Malaysia.',
+      body: `
+<p>When people think about watching a race abroad, they think Europe. But one of the best circuits in the world is a short flight from Jakarta. We took the group to Sepang, and I came home wondering why more Indonesians do not do this.</p>
+
+<h2>A circuit built for watching</h2>
+<p>Sepang was designed by Hermann Tilke, the same designer behind many modern F1 tracks. The main grandstand is the signature: a huge covered stand, with the long back straight and the main straight running either side of the final hairpin. From there you can see a lot of the action without moving.</p>
+<p>The roof matters more than you think, because of the next point.</p>
+
+<h2>Heat, then rain</h2>
+<p>Malaysia weather in one sentence: it is very hot, and then, usually in the afternoon, it pours. That is why Sepang has given some famous wet races over the years. Bring a poncho, keep your phone in a zip bag, and do not plan anything for the moment the sky turns grey.</p>
+
+<h2>Getting there</h2>
+<p>The circuit is right next to <strong>KLIA</strong>, Kuala Lumpur’s main airport. You can stay near the airport or in the city. From the city it is around an hour by car, longer on race day with the traffic. On our trip we arrange transport as a group, so nobody is stuck waiting for a ride after the race.</p>
+
+<h2>The Formula 1 story</h2>
+<p>Formula 1 raced at Sepang from 1999 until 2017. It was one of the first races in Asia on the modern calendar, and for a lot of Indonesian fans of my generation, the Malaysian Grand Prix was the closest F1 ever felt. I still hope it comes back. Until then, the circuit is very much alive with other big race weekends.</p>
+
+<h2>Practical bits for Indonesian fans</h2>
+<ul>
+  <li><strong>Visa:</strong> Indonesian passport holders do not need a visa for a short visit to Malaysia. Passport valid for at least six months.</li>
+  <li><strong>Money:</strong> Malaysian ringgit. Cards work in most places, but bring some cash for food stalls.</li>
+  <li><strong>Pack:</strong> hat, sunscreen, poncho, and earplugs.</li>
+</ul>
+
+<h2>Want to come?</h2>
+<p>If you want to join our next trip to Sepang, message us. For more racing in the region, read my <a href="/journal/singapore-grand-prix-2026-night-race-trip-diary">Singapore 2026 night race diary</a>.</p>
+`,
+      trip: {
+        comp: 'Motorsport · Malaysia',
+        date: 'Race weekend',
+        name: 'Sepang trip',
+        venue: 'Sepang International Circuit, Malaysia',
+        price: null,
+        wa: 'Hi Avi, I want to join the next Kemal Sports trip to Sepang.',
+      },
+      faq: [
+        { q: 'Where is Sepang International Circuit?', a: 'Sepang International Circuit is in Selangor, Malaysia, about 60 km south of Kuala Lumpur and next to Kuala Lumpur International Airport (KLIA).' },
+        { q: 'Does Formula 1 still race in Malaysia?', a: 'No. The Malaysian Formula 1 Grand Prix was held at Sepang from 1999 to 2017. The circuit still hosts other major race weekends.' },
+        { q: 'Do Indonesians need a visa to visit Malaysia?', a: 'No. Indonesian passport holders can visit Malaysia for a short stay without a visa. The passport should be valid for at least six months.' },
+        { q: 'How do you get to Sepang circuit from Kuala Lumpur?', a: 'By car or arranged transport, around an hour from the city centre and longer on race day. The circuit is close to KLIA.' },
+        { q: 'Does Kemal Sports run trips to Sepang?', a: 'Yes. Message the Kemal Sports team on WhatsApp to hear about the next Sepang trip first.' },
+      ],
+      signoff: 'See you in the grandstand. Kemal',
+    },
+    id: {
+      slug: 'trip-sirkuit-sepang-malaysia',
+      category: 'Catatan trip · Motorsport',
+      short: 'Sepang, Malaysia',
+      title: 'Sepang: sirkuit tetangga, dan kenapa fans Indonesia harus ke sana',
+      seoTitle: 'Trip Sirkuit Sepang Malaysia dari Indonesia: Panduan Akhir Pekan Balap | Kemal Sports',
+      description:
+        'Kemal cerita soal trip akhir pekan balap kami ke Sepang International Circuit, Malaysia: tribun utamanya, panas dan hujannya, cara ke sana dari Kuala Lumpur, dan sejarah Formula 1-nya.',
+      dek: 'Salah satu sirkuit kelas dunia paling dekat dengan Indonesia, dengan tribun yang terasa dibangun untuk fans. Begini akhir pekan kami di Sepang.',
+      imageAlt: 'Rombongan Kemal Sports dengan bendera Indonesia di tribun seberang gedung pit',
+      caption: 'Rombongan kami di tribun utama.',
+      answer:
+        '<strong>Sepang International Circuit</strong> ada di Selangor, Malaysia, sekitar 60 km di selatan Kuala Lumpur dan tepat di sebelah Bandara Internasional Kuala Lumpur. Sirkuit ini menjadi tuan rumah <strong>Grand Prix Formula 1 Malaysia dari 1999 sampai 2017</strong> dan masih jadi salah satu sirkuit terbaik di Asia untuk nonton balapan. Untuk fans Indonesia, penerbangannya singkat dan <strong>tanpa visa</strong> untuk kunjungan singkat ke Malaysia.',
+      body: `
+<p>Kalau orang membayangkan nonton balapan di luar negeri, yang terpikir Eropa. Padahal salah satu sirkuit terbaik di dunia cuma penerbangan singkat dari Jakarta. Kami bawa rombongan ke Sepang, dan aku pulang dengan pertanyaan: kenapa nggak lebih banyak orang Indonesia ke sini?</p>
+
+<h2>Sirkuit yang dibangun untuk ditonton</h2>
+<p>Sepang dirancang oleh Hermann Tilke, perancang yang sama di balik banyak sirkuit F1 modern. Ciri khasnya tribun utama: tribun besar beratap, dengan trek lurus belakang dan trek lurus utama di kedua sisi tikungan hairpin terakhir. Dari situ kamu bisa lihat banyak aksi tanpa pindah tempat.</p>
+<p>Atapnya lebih penting dari yang kamu kira, karena poin berikutnya.</p>
+
+<h2>Panas, lalu hujan</h2>
+<p>Cuaca Malaysia dalam satu kalimat: panas sekali, lalu biasanya sore hari hujan deras. Itulah kenapa Sepang pernah menyajikan beberapa balapan basah yang terkenal. Bawa ponco, simpan HP di plastik zip, dan jangan rencanakan apa-apa saat langit mulai abu-abu.</p>
+
+<h2>Cara ke sana</h2>
+<p>Sirkuitnya tepat di sebelah <strong>KLIA</strong>, bandara utama Kuala Lumpur. Kamu bisa menginap dekat bandara atau di kota. Dari kota sekitar satu jam naik mobil, lebih lama di hari balapan karena macet. Di trip kami, transportasi diatur untuk rombongan, jadi nggak ada yang terjebak menunggu jemputan setelah balapan.</p>
+
+<h2>Cerita Formula 1-nya</h2>
+<p>Formula 1 balapan di Sepang dari 1999 sampai 2017. Ini salah satu balapan Asia pertama di kalender modern, dan untuk banyak fans Indonesia segenerasiku, Grand Prix Malaysia adalah saat F1 terasa paling dekat. Aku masih berharap F1 kembali. Sampai saat itu, sirkuitnya tetap hidup dengan akhir pekan balap besar lainnya.</p>
+
+<h2>Hal praktis untuk fans Indonesia</h2>
+<ul>
+  <li><strong>Visa:</strong> pemegang paspor Indonesia tidak butuh visa untuk kunjungan singkat ke Malaysia. Paspor berlaku minimal enam bulan.</li>
+  <li><strong>Uang:</strong> ringgit Malaysia. Kartu bisa dipakai di banyak tempat, tapi bawa uang tunai untuk warung makan.</li>
+  <li><strong>Bawa:</strong> topi, sunscreen, ponco, dan penyumbat telinga.</li>
+</ul>
+
+<h2>Mau ikut?</h2>
+<p>Kalau mau ikut trip ke Sepang berikutnya, chat kami. Untuk balapan lain di kawasan ini, baca <a href="/id/jurnal/trip-f1-singapura-2026">catatan balapan malam Singapura 2026</a> aku.</p>
+`,
+      trip: {
+        comp: 'Motorsport · Malaysia',
+        date: 'Akhir pekan balap',
+        name: 'Trip Sepang',
+        venue: 'Sepang International Circuit, Malaysia',
+        price: null,
+        wa: 'Halo Avi, saya mau ikut trip Kemal Sports berikutnya ke Sepang.',
+      },
+      faq: [
+        { q: 'Di mana Sepang International Circuit?', a: 'Sepang International Circuit ada di Selangor, Malaysia, sekitar 60 km di selatan Kuala Lumpur dan dekat Bandara Internasional Kuala Lumpur (KLIA).' },
+        { q: 'Apakah Formula 1 masih balapan di Malaysia?', a: 'Tidak. Grand Prix Formula 1 Malaysia digelar di Sepang dari 1999 sampai 2017. Sirkuitnya masih menggelar akhir pekan balap besar lainnya.' },
+        { q: 'Apakah orang Indonesia butuh visa ke Malaysia?', a: 'Tidak. Pemegang paspor Indonesia bisa berkunjung singkat ke Malaysia tanpa visa. Paspor sebaiknya berlaku minimal enam bulan.' },
+        { q: 'Bagaimana cara ke sirkuit Sepang dari Kuala Lumpur?', a: 'Naik mobil atau transportasi yang diatur, sekitar satu jam dari pusat kota dan lebih lama di hari balapan. Sirkuitnya dekat KLIA.' },
+        { q: 'Apakah Kemal Sports punya trip ke Sepang?', a: 'Ya. Chat tim Kemal Sports di WhatsApp supaya dikabari duluan untuk trip Sepang berikutnya.' },
+      ],
+      signoff: 'Sampai ketemu di tribun. Kemal',
+    },
+  },
+]
+
+export const WA_BASE = WA

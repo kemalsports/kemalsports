@@ -1,0 +1,81 @@
+/* Trip Journal: reuses the homepage tokens from site.css. The signature element is the black "short answer" scoreboard at the top of every post. */
+.nav ul a[aria-current="page"]{color:var(--pink-deep);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+
+.j-wrap{max-width:760px;margin:0 auto;padding:0 24px}
+
+.crumbs ol{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0;font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-2)}
+.crumbs li+li::before{content:"/";margin-right:8px;color:var(--line)}
+.crumbs a{text-decoration:none}
+.crumbs a:hover{color:var(--pink-deep)}
+
+/* journal index */
+.j-hero{position:relative;overflow:hidden;padding:64px 0 56px;border-bottom:2.5px solid var(--ink)}
+.j-hero .wrap{display:flex;flex-direction:column;gap:20px;position:relative}
+.j-hero h1{font-size:clamp(56px,10vw,128px)}
+.j-hero h1 em{color:var(--pink-deep);font-style:italic}
+.j-hero .bars{position:absolute;right:-60px;top:-40px;bottom:-40px;display:flex;gap:18px;pointer-events:none}
+.j-hero .bars i{display:block;width:70px;background:var(--pink);transform:skewX(-18deg)}
+.j-hero .bars i:nth-child(2){opacity:.55}
+.j-hero .bars i:nth-child(3){opacity:.25}
+@media (max-width:760px){.j-hero .bars{display:none}}
+
+.j-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.j-item{border-bottom:2.5px solid var(--ink)}
+.j-item:first-child{border-top:2.5px solid var(--ink)}
+.j-link{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:32px;align-items:center;padding:32px 0;text-decoration:none}
+.j-link img{width:100%;aspect-ratio:3/2;object-fit:cover;border:2.5px solid var(--ink)}
+.j-link h2{font-size:clamp(32px,4.4vw,52px);transition:color .15s ease}
+.j-link:hover h2{color:var(--pink-deep)}
+.j-text{display:flex;flex-direction:column;gap:14px}
+.j-text p:not(.eyebrow){color:var(--ink-2);max-width:56ch}
+.j-more{font-family:var(--display);font-weight:800;font-style:italic;font-size:19px;letter-spacing:1px;text-transform:uppercase;text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:4px;text-underline-offset:5px}
+@media (max-width:760px){.j-link{grid-template-columns:1fr;gap:20px;padding:28px 0}}
+
+/* post */
+.post-head{padding:48px 0 32px;display:flex;flex-direction:column;gap:20px}
+.post-head h1{font-size:clamp(44px,7.4vw,84px)}
+.dek{font-size:21px;line-height:1.5;color:var(--ink-2);max-width:60ch}
+.byline{font-size:16px;color:var(--ink-2)}
+.byline a{font-weight:700;color:var(--ink);text-underline-offset:3px}
+
+.post-hero{margin:0 auto;max-width:1100px;padding:0 24px}
+.post-hero img{width:100%;height:auto;aspect-ratio:3/2;max-height:620px;object-fit:cover;border:2.5px solid var(--ink)}
+.post-hero figcaption{font-size:14px;color:var(--ink-2);margin-top:10px}
+
+.post-body{padding:48px 0 32px;display:flex;flex-direction:column;gap:22px;font-size:18px;line-height:1.65}
+.post-body h2{font-size:clamp(32px,4.6vw,46px);margin-top:28px}
+.post-body h3{font-size:26px;margin-top:8px}
+.post-body p,.post-body li{max-width:68ch}
+.post-body ul,.post-body ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+.post-body a{color:var(--pink-deep);font-weight:600;text-underline-offset:3px}
+.post-body strong{font-weight:700}
+
+.answer{background:var(--ink);color:#fff;padding:28px 28px 30px;border:2.5px solid var(--ink);box-shadow:8px 8px 0 var(--pink);display:flex;flex-direction:column;gap:12px}
+.answer p:not(.eyebrow){font-size:19px;line-height:1.6;color:#fff;max-width:none}
+
+.stub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 28px;align-items:center;padding:26px 28px;border:2.5px dashed var(--ink);background:var(--paper-2);margin-top:12px}
+.stub-info{display:flex;flex-direction:column;gap:6px}
+.stub-info h3{font-size:34px;margin:0}
+.stub-info p{font-size:16px;color:var(--ink-2)}
+.stub-price{font-family:var(--display);font-weight:800;font-style:italic;font-size:22px;text-transform:uppercase;color:var(--ink)}
+.stub-ctas{display:flex;flex-direction:column;gap:10px}
+.stub .btn{min-height:48px;font-size:18px}
+.post-body .stub a.btn{color:var(--ink);font-weight:800}
+.post-body .stub a.btn-ink{color:#fff}
+@media (max-width:640px){.stub{grid-template-columns:1fr}}
+
+.faq{display:flex;flex-direction:column;gap:0;margin-top:20px}
+.faq h2{margin-bottom:16px}
+.faq details{border-top:2.5px solid var(--ink)}
+.faq details:last-child{border-bottom:2.5px solid var(--ink)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-family:var(--display);font-weight:800;font-style:italic;font-size:24px;line-height:1.1;text-transform:uppercase}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:32px;color:var(--pink-deep);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 0 20px}
+
+.signoff{font-family:var(--display);font-weight:800;font-style:italic;font-size:26px;text-transform:uppercase;margin-top:8px}
+
+.j-next{padding:64px 0 80px;border-top:2.5px solid var(--ink)}
+.j-next .sec-head{margin-bottom:24px}
+.j-next h2{font-size:clamp(36px,5vw,56px)}

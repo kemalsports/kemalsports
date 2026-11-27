@@ -11,6 +11,10 @@ const nextConfig = {
       beforeFiles: [
         { source: '/', destination: '/index.html' },
         { source: '/id', destination: '/id/index.html' },
+        { source: '/journal', destination: '/journal/index.html' },
+        { source: '/journal/:slug([a-z0-9-]+)', destination: '/journal/:slug/index.html' },
+        { source: '/id/jurnal', destination: '/id/jurnal/index.html' },
+        { source: '/id/jurnal/:slug([a-z0-9-]+)', destination: '/id/jurnal/:slug/index.html' },
       ],
     }
   },
