@@ -6,6 +6,195 @@ const WA = 'https://wa.me/6281918181840?text='
 
 export const posts = [
   {
+    key: 'scam-warning',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    image: { src: '/img/journal-scam-hero.jpg', width: 1200, height: 800 },
+    en: {
+      slug: 'fake-kemal-sports-accounts-scam-warning',
+      category: 'Official announcement · Scam alert',
+      short: 'Fake Kemal Sports accounts',
+      title: 'Someone is pretending to be us: how to spot a fake Kemal Sports account',
+      seoTitle: 'Scam Alert: Fake Kemal Sports Accounts and How to Check | Kemal Sports',
+      description:
+        'Fake accounts such as @kemalsporttravel are copying Kemal Sports’ name, logo and trip posters to take transfers. Here are our only official accounts, the one booking number, four checks before you pay and what to do if you already transferred.',
+      dek: 'Fake accounts are using our name, logo and posters to take people’s money. Read this before you transfer anything.',
+      imageAlt: 'Illustration: hands holding a phone at night, showing a chat message demanding an urgent bank transfer with a red warning sign over it',
+      caption: 'Official announcement from Kemal Sports, November 2026. Illustration.',
+      answer:
+        'The Instagram account <strong>@kemalsporttravel</strong> and its WhatsApp number are <strong>not Kemal Sports</strong>. Our only official accounts are <strong>@kemalsports</strong> and <strong>@kemalpalevi</strong>, our only website is <strong>www.kemalsports.com</strong>, and trips are booked only through WhatsApp <strong>+62 819-1818-1840 (Avi)</strong>. If anyone else asks you to transfer money, do not pay.',
+      body: `
+<p>Over the last few weeks a number of you have messaged us about trips you saw advertised on Instagram. Some of those ads were not ours. Someone has set up fake accounts using the Kemal Sports name, logo and trip posters, and they are asking people to transfer deposits to their own bank accounts. Please read this to the end before you pay anyone.</p>
+
+<h2>This is not our account</h2>
+<figure class="post-fig">
+  <img src="/img/journal-scam-fake-account.webp" alt="Screenshot of the Instagram profile kemalsporttravel with a blue tick, about 24.7 thousand followers, a blue circle logo and a WhatsApp link, stamped FAKE" width="1080" height="1350" loading="lazy" decoding="async">
+  <figcaption>The fake profile @kemalsporttravel.</figcaption>
+</figure>
+<p><strong>@kemalsporttravel</strong> has nothing to do with Kemal Sports. The blue tick, the sponsored ads and the 24 thousand followers <strong>do not prove it is real</strong>. The WhatsApp number in its bio, starting +62 823, is <strong>not our number</strong>.</p>
+
+<h2>How the scam works</h2>
+<figure class="post-fig">
+  <img src="/img/journal-scam-scam-method.webp" alt="A sponsored Instagram ad from the fake account, copying our AFC Asian Cup 2027 umroh trip poster with a Chat on WhatsApp button" width="1080" height="1350" loading="lazy" decoding="async">
+  <figcaption>A sponsored ad from the fake account, using a copy of our poster.</figcaption>
+</figure>
+<ol>
+  <li><strong>They copy our poster.</strong> The trip name, the price and the design are copied exactly.</li>
+  <li><strong>They pay for a sponsored ad</strong> so it shows up in your feed and looks official.</li>
+  <li><strong>They move you to a private WhatsApp</strong> with a “promo” or “last slot” so you rush.</li>
+  <li><strong>They ask for a deposit or full payment.</strong> The money goes to their account, <strong>not to us</strong>.</li>
+</ol>
+
+<h2>Our only logo</h2>
+<figure class="post-fig">
+  <img src="/img/journal-scam-official-logo.webp" alt="The official pink Kemal Sports wordmark next to the fake blue circle KEMALSPORT TRAVEL logo, crossed out" width="1080" height="1350" loading="lazy" decoding="async">
+  <figcaption>Ours is the pink wordmark. The blue circle logo is not ours.</figcaption>
+</figure>
+<p>The blue circle “KEMALSPORT TRAVEL” logo belongs to the fake account. We have <strong>never</strong> used it. Be careful though: a fake account can also paste our real logo onto its posters, so always check <strong>which account posted it</strong>.</p>
+
+<h2>Our only official accounts</h2>
+<figure class="post-fig">
+  <img src="/img/journal-scam-official-accounts.webp" alt="List of official Kemal Sports accounts on Instagram, YouTube, TikTok, Threads, the website and the WhatsApp booking number" width="1080" height="1350" loading="lazy" decoding="async">
+  <figcaption>Anything not on this list is not us.</figcaption>
+</figure>
+<ul>
+  <li><strong>Instagram:</strong> @kemalsports and @kemalpalevi</li>
+  <li><strong>YouTube:</strong> Kemal Palevi, @KemalPaleviTV</li>
+  <li><strong>TikTok:</strong> @kemalpalevi</li>
+  <li><strong>Threads:</strong> @kemalsports and @kemalpalevi</li>
+  <li><strong>Website:</strong> www.kemalsports.com</li>
+  <li><strong>WhatsApp booking:</strong> +62 819-1818-1840 (Avi)</li>
+</ul>
+<p>Check the spelling letter by letter: <strong>kemalsports</strong>, not kemalsporttravel, kemalsport_travel or anything similar.</p>
+
+<h2>Before you transfer, check these four things</h2>
+<ul>
+  <li><strong>The account.</strong> The username must be exactly @kemalsports or @kemalpalevi.</li>
+  <li><strong>The blue tick.</strong> It can be bought now. It does not prove an account is real.</li>
+  <li><strong>The number.</strong> Trips are booked only through WhatsApp +62 819-1818-1840 (Avi).</li>
+  <li><strong>The bank account.</strong> Check it at cekrekening.id first. Unsure? Confirm with our official WhatsApp before you pay anything.</li>
+</ul>
+
+<h2>Already transferred? Don’t stay quiet. Report it.</h2>
+<ol>
+  <li><strong>Screenshot</strong> every chat and the transfer receipt.</li>
+  <li><strong>Report the fake account</strong> on Instagram: Report → Pretending to be someone else.</li>
+  <li><strong>Call your bank</strong> as soon as you can, then report it at patrolisiber.id or iasc.ojk.go.id.</li>
+  <li><strong>Tell us</strong> on our official WhatsApp +62 819-1818-1840 or through www.kemalsports.com.</li>
+</ol>
+<p>Please share this with your friends and family so nobody else gets caught.</p>
+`,
+      trip: {
+        comp: 'Official announcement',
+        date: 'November 2026',
+        name: 'Not sure an offer is really from us?',
+        venue: 'Official WhatsApp: +62 819-1818-1840 (Avi)',
+        note: 'Check with us before you pay anything',
+        wa: 'Hi Avi, I want to check whether this account or trip offer is really from Kemal Sports.',
+      },
+      faq: [
+        { q: 'Is @kemalsporttravel the official Kemal Sports account?', a: 'No. @kemalsporttravel is a fake account with no connection to Kemal Sports. Our official Instagram accounts are @kemalsports and @kemalpalevi.' },
+        { q: 'What is the official Kemal Sports booking number?', a: 'Trips are booked only through WhatsApp +62 819-1818-1840 (Avi). Any other number is not ours.' },
+        { q: 'Does a blue tick mean the account is real?', a: 'No. Blue ticks can be bought now, and the fake account has one. Always check the exact username instead.' },
+        { q: 'How can I check a bank account before transferring?', a: 'Search the account number at cekrekening.id, and confirm with our official WhatsApp before you pay anything.' },
+        { q: 'What should I do if I already transferred money to a fake account?', a: 'Screenshot the chats and receipt, report the account on Instagram, call your bank straight away, report it at patrolisiber.id or iasc.ojk.go.id, and let us know on our official WhatsApp.' },
+      ],
+      signoff: 'Stay safe, and see you at the next match. Kemal',
+    },
+    id: {
+      slug: 'waspada-penipuan-akun-palsu-kemal-sports',
+      category: 'Pengumuman resmi · Waspada penipuan',
+      short: 'Akun palsu Kemal Sports',
+      title: 'Ada yang ngaku-ngaku jadi kami: cara mengenali akun palsu Kemal Sports',
+      seoTitle: 'Waspada Penipuan: Akun Palsu Kemal Sports dan Cara Ceknya | Kemal Sports',
+      description:
+        'Akun palsu seperti @kemalsporttravel memakai nama, logo dan poster trip Kemal Sports untuk minta transfer. Ini daftar akun resmi kami, satu-satunya nomor booking, 4 hal yang wajib dicek sebelum bayar, dan yang harus dilakukan kalau sudah terlanjur transfer.',
+      dek: 'Akun palsu pakai nama, logo dan poster kami buat nipu. Baca sampai habis sebelum transfer apa pun.',
+      imageAlt: 'Ilustrasi: tangan memegang HP di malam hari, menampilkan chat yang minta transfer bank segera dengan tanda peringatan merah',
+      caption: 'Pengumuman resmi Kemal Sports, November 2026. Ilustrasi.',
+      answer:
+        'Akun Instagram <strong>@kemalsporttravel</strong> dan nomor WhatsApp-nya <strong>bukan Kemal Sports</strong>. Akun resmi kami cuma <strong>@kemalsports</strong> dan <strong>@kemalpalevi</strong>, website resmi cuma <strong>www.kemalsports.com</strong>, dan booking trip cuma lewat WhatsApp <strong>+62 819-1818-1840 (Avi)</strong>. Kalau ada pihak lain yang minta transfer, jangan bayar.',
+      body: `
+<p>Beberapa minggu terakhir banyak dari kalian yang chat kami soal trip yang kalian lihat di iklan Instagram. Sebagian iklan itu bukan punya kami. Ada yang bikin akun palsu pakai nama, logo dan poster trip Kemal Sports, lalu minta orang transfer DP ke rekening mereka sendiri. Tolong baca sampai habis sebelum kamu bayar ke siapa pun.</p>
+
+<h2>Ini bukan akun kami</h2>
+<figure class="post-fig">
+  <img src="/img/journal-scam-fake-account.webp" alt="Tangkapan layar profil Instagram kemalsporttravel dengan centang biru, sekitar 24,7 ribu followers, logo lingkaran biru dan link WhatsApp, dicap PALSU" width="1080" height="1350" loading="lazy" decoding="async">
+  <figcaption>Profil palsu @kemalsporttravel.</figcaption>
+</figure>
+<p>Akun <strong>@kemalsporttravel</strong> tidak ada hubungannya dengan Kemal Sports. Centang biru, iklan bersponsor dan 24 ribu followers <strong>bukan jaminan asli</strong>. Nomor WhatsApp di bio-nya, yang berawalan +62 823, <strong>bukan nomor kami</strong>.</p>
+
+<h2>Modus penipuannya</h2>
+<figure class="post-fig">
+  <img src="/img/journal-scam-scam-method.webp" alt="Iklan bersponsor Instagram dari akun palsu yang menyalin poster trip umroh dan AFC Asian Cup 2027 kami, dengan tombol Ngobrol di WhatsApp" width="1080" height="1350" loading="lazy" decoding="async">
+  <figcaption>Contoh iklan bersponsor dari akun palsu, pakai salinan poster kami.</figcaption>
+</figure>
+<ol>
+  <li><strong>Copas poster kami.</strong> Nama trip, harga, sampai desain poster disalin persis.</li>
+  <li><strong>Pasang iklan bersponsor</strong> biar muncul di feed kamu dan kelihatan resmi.</li>
+  <li><strong>Arahkan ke WA pribadi.</strong> Dikasih “promo” atau “slot terakhir” biar kamu buru-buru.</li>
+  <li><strong>Minta DP atau transfer.</strong> Uangnya masuk ke rekening mereka, <strong>bukan ke kami</strong>.</li>
+</ol>
+
+<h2>Logo kami cuma ini</h2>
+<figure class="post-fig">
+  <img src="/img/journal-scam-official-logo.webp" alt="Logo resmi Kemal Sports berwarna pink di samping logo palsu lingkaran biru KEMALSPORT TRAVEL yang dicoret" width="1080" height="1350" loading="lazy" decoding="async">
+  <figcaption>Logo kami yang pink. Logo lingkaran biru bukan punya kami.</figcaption>
+</figure>
+<p>Logo lingkaran biru “KEMALSPORT TRAVEL” dipakai akun palsu. Kami <strong>tidak pernah</strong> pakai logo itu. Tapi hati-hati: akun palsu juga bisa nempelin logo asli kami di posternya, jadi selalu cek juga <strong>akun yang posting</strong>.</p>
+
+<h2>Cuma ini akun resmi kami</h2>
+<figure class="post-fig">
+  <img src="/img/journal-scam-official-accounts.webp" alt="Daftar akun resmi Kemal Sports di Instagram, YouTube, TikTok, Threads, website dan nomor WhatsApp booking" width="1080" height="1350" loading="lazy" decoding="async">
+  <figcaption>Selain akun di daftar ini, itu bukan kami.</figcaption>
+</figure>
+<ul>
+  <li><strong>Instagram:</strong> @kemalsports dan @kemalpalevi</li>
+  <li><strong>YouTube:</strong> Kemal Palevi, @KemalPaleviTV</li>
+  <li><strong>TikTok:</strong> @kemalpalevi</li>
+  <li><strong>Threads:</strong> @kemalsports dan @kemalpalevi</li>
+  <li><strong>Website:</strong> www.kemalsports.com</li>
+  <li><strong>WA booking:</strong> +62 819-1818-1840 (Avi)</li>
+</ul>
+<p>Cek ejaannya huruf per huruf: <strong>kemalsports</strong>, bukan kemalsporttravel, kemalsport_travel atau sejenisnya.</p>
+
+<h2>Sebelum transfer, cek 4 hal ini</h2>
+<ul>
+  <li><strong>Cek akun.</strong> Username harus persis @kemalsports atau @kemalpalevi.</li>
+  <li><strong>Centang biru.</strong> Sekarang bisa dibeli. Bukan bukti akun itu asli.</li>
+  <li><strong>Cek nomor.</strong> Booking trip resmi cuma lewat WA +62 819-1818-1840 (Avi).</li>
+  <li><strong>Cek rekening.</strong> Cek dulu di cekrekening.id. Ragu? Konfirmasi ke WA resmi kami sebelum bayar apa pun.</li>
+</ul>
+
+<h2>Udah terlanjur transfer? Jangan diam. Laporkan.</h2>
+<ol>
+  <li><strong>Screenshot</strong> semua chat dan bukti transfer.</li>
+  <li><strong>Report akun palsunya</strong> di Instagram: Laporkan → Berpura-pura jadi orang lain.</li>
+  <li><strong>Hubungi bank kamu</strong> secepatnya, lalu lapor ke patrolisiber.id atau iasc.ojk.go.id.</li>
+  <li><strong>Kabari kami</strong> di WA resmi +62 819-1818-1840 atau lewat www.kemalsports.com.</li>
+</ol>
+<p>Share ke teman dan keluarga, biar gak ada korban lagi.</p>
+`,
+      trip: {
+        comp: 'Pengumuman resmi',
+        date: 'November 2026',
+        name: 'Ragu tawaran itu dari kami?',
+        venue: 'WA resmi: +62 819-1818-1840 (Avi)',
+        note: 'Konfirmasi dulu sebelum bayar apa pun',
+        wa: 'Halo Avi, saya mau cek apakah akun atau tawaran trip ini benar dari Kemal Sports.',
+      },
+      faq: [
+        { q: 'Apakah @kemalsporttravel akun resmi Kemal Sports?', a: 'Bukan. @kemalsporttravel adalah akun palsu yang tidak ada hubungannya dengan Kemal Sports. Akun Instagram resmi kami @kemalsports dan @kemalpalevi.' },
+        { q: 'Berapa nomor booking resmi Kemal Sports?', a: 'Booking trip cuma lewat WhatsApp +62 819-1818-1840 (Avi). Selain nomor itu, bukan nomor kami.' },
+        { q: 'Apakah centang biru berarti akunnya asli?', a: 'Tidak. Centang biru sekarang bisa dibeli, dan akun palsu itu juga punya. Selalu cek username-nya persis.' },
+        { q: 'Bagaimana cara cek rekening sebelum transfer?', a: 'Cek nomor rekeningnya di cekrekening.id, lalu konfirmasi ke WhatsApp resmi kami sebelum bayar apa pun.' },
+        { q: 'Apa yang harus dilakukan kalau sudah terlanjur transfer ke akun palsu?', a: 'Screenshot semua chat dan bukti transfer, report akunnya di Instagram, hubungi bank kamu secepatnya, lapor ke patrolisiber.id atau iasc.ojk.go.id, dan kabari kami di WhatsApp resmi.' },
+      ],
+      signoff: 'Tetap waspada, sampai ketemu di pertandingan berikutnya. Kemal',
+    },
+  },
+
+  {
     key: 'ao-2027-cost',
     published: '2026-11-29',
     updated: '2026-11-29',
