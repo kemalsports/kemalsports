@@ -6,6 +6,195 @@ const WA = 'https://wa.me/6281918181840?text='
 
 export const posts = [
   {
+    key: 'ao-2027-cost',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    image: { src: '/img/journal-ao-rod-laver.jpg', width: 1200, height: 510 },
+    en: {
+      slug: 'australian-open-2027-trip-cost-diy-vs-package',
+      category: 'Price guide · Tennis',
+      short: 'Australian Open 2027 cost',
+      title: 'Australian Open 2027 from Indonesia: going on your own vs joining our trip',
+      seoTitle: 'Australian Open 2027 Trip Cost from Indonesia: DIY vs Package | Kemal Sports',
+      description:
+        'What it really costs to watch the Australian Open 2027 semifinals at Rod Laver Arena from Jakarta. Flights, tickets, hotel and transfers priced one by one: about Rp 42.3 million on your own vs Rp 36.9 million with Kemal Sports × TLN.',
+      dek: 'Women’s semifinal on 28 January, men’s on 29 January, Rod Laver Arena. We priced every piece of the trip so you can judge for yourself.',
+      imageAlt: 'Illustration: a packed tennis arena at night with a floodlit blue court and the Melbourne skyline beyond',
+      caption: 'Semifinal night at Rod Laver Arena. Illustration.',
+      answer:
+        'Watching both Australian Open 2027 singles semifinals from Jakarta costs about <strong>Rp 42,300,000 per person</strong> if you book flights, tickets, hotel and transfers yourself. Our Kemal Sports × Traveling Luar Negeri trip is <strong>Rp 36,900,000 per person</strong> for the same things plus a tour leader, so you save about <strong>Rp 5,400,000</strong>. The Australian visa is not included in either option.',
+      body: `
+<p>Every January someone asks me the same question: is it cheaper to just go to the Australian Open on your own? Fair question. So we did the maths properly, item by item, using real 2026 prices.</p>
+
+<h2>Option 1: going on your own</h2>
+<p>Here is what the same trip costs if you book every piece yourself: Garuda both ways, both semifinal tickets and five nights in Melbourne.</p>
+<div class="cost-table" role="region" aria-label="Cost of going on your own" tabindex="0">
+<table>
+  <thead><tr><th scope="col">Item</th><th scope="col">Estimate per person</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Garuda return flights<small>Jakarta – Melbourne, AO season</small></th><td>± Rp 14,000,000</td></tr>
+    <tr><th scope="row">Women’s + men’s semifinal tickets<small>2026 official prices: A$339 + A$569, if you can get them</small></th><td>± Rp 10,900,000</td></tr>
+    <tr><th scope="row">Hotel, 5 nights<small>Own room, average A$262 a night</small></th><td>± Rp 15,700,000</td></tr>
+    <tr><th scope="row">Airport transfers, both ways<small>Taxi or ride-hailing, about A$140</small></th><td>± Rp 1,700,000</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Total</th><td>± Rp 42,300,000</td></tr></tfoot>
+</table>
+</div>
+<p class="cost-note">Estimates per person at about Rp 12,000 per Australian dollar. Tickets use the cheapest 2026 official seats. Hotel uses the average Melbourne hotel rate in January 2026. The Australian visa is not included in either option.</p>
+
+<h2>Option 2: joining the Kemal Sports × TLN trip</h2>
+<p>One price, everything sorted: <strong>Rp 36,900,000 per person</strong>. That covers:</p>
+<ul>
+  <li>Garuda Indonesia return flights (full-service)</li>
+  <li>Accommodation in Melbourne</li>
+  <li>Airport transfers by car</li>
+  <li>Tickets to the women’s <strong>and</strong> men’s semifinals at Rod Laver Arena</li>
+  <li>A tour leader from departure to coming home</li>
+</ul>
+
+<h2>Head to head</h2>
+<div class="cost-table" role="region" aria-label="Going on your own vs joining the trip" tabindex="0">
+<table>
+  <thead><tr><th scope="col">Option</th><th scope="col">Per person</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Going on your own</th><td>± Rp 42,300,000</td></tr>
+    <tr><th scope="row">Joining our trip</th><td>Rp 36,900,000</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">You save about</th><td>Rp 5,400,000</td></tr></tfoot>
+</table>
+</div>
+<p>And that is before you count the hours of sorting it all out yourself.</p>
+
+<h2>What the calculator leaves out</h2>
+<ul>
+  <li><strong>Semifinal tickets go fast.</strong> Rod Laver seats for the late rounds sell out quickly. Leave it late and what is left is on resale, far above the official price.</li>
+  <li><strong>Four bookings become one chat.</strong> Flights, hotel, tickets and transfers: no ticket wars, no juggling four websites.</li>
+  <li><strong>A tour leader with you.</strong> From Jakarta and back. Lost in Melbourne? Someone has it handled.</li>
+  <li><strong>Watching with Adryan &amp; Nessa.</strong> It is not just tennis, it is the whole trip with a group.</li>
+</ul>
+
+<h2>The itinerary, 26 January – 1 February 2027</h2>
+<ul>
+  <li><strong>Tue 26 Jan:</strong> Jakarta → Melbourne on Garuda via Denpasar, arriving the next morning.</li>
+  <li><strong>Wed 27 Jan:</strong> Free time to explore Melbourne.</li>
+  <li><strong>Thu 28 Jan:</strong> Women’s semifinal at Rod Laver Arena (ticket included).</li>
+  <li><strong>Fri 29 Jan:</strong> Men’s semifinal at Rod Laver Arena (ticket included).</li>
+  <li><strong>Sat–Sun 30–31 Jan:</strong> Women’s and men’s finals, optional with an add-on ticket.</li>
+  <li><strong>Mon 1 Feb:</strong> Melbourne → Jakarta, Garuda direct, arriving in the afternoon.</li>
+</ul>
+<p>Places are limited. If you want in, message Avi on WhatsApp and we will hold your seat.</p>
+`,
+      trip: {
+        comp: 'Australian Open · Grand Slam tennis',
+        date: '26 Jan – 1 Feb 2027',
+        name: 'Australian Open 2027: Semifinals',
+        venue: 'Rod Laver Arena, Melbourne',
+        price: 'Rp 36,900,000 per person',
+        wa: 'Hi Avi, I want to book the Australian Open 2027 semifinal trip (26 Jan – 1 Feb 2027).',
+      },
+      faq: [
+        { q: 'How much does it cost to watch the Australian Open 2027 from Indonesia?', a: 'Booking flights, both semifinal tickets, five hotel nights and airport transfers yourself comes to about Rp 42,300,000 per person. The Kemal Sports × TLN semifinal trip is Rp 36,900,000 per person.' },
+        { q: 'When are the Australian Open 2027 semifinals?', a: 'The women’s singles semifinal is on Thursday 28 January 2027 and the men’s on Friday 29 January 2027, both at Rod Laver Arena in Melbourne.' },
+        { q: 'What is included in the trip?', a: 'Garuda Indonesia return flights, accommodation, airport transfers by car, standard tickets to both semifinals and a tour leader. Final tickets are available as an add-on.' },
+        { q: 'Is the Australian visa included?', a: 'No. Indonesian passport holders need an Australian visa, which is not included in either option. We help you with the application.' },
+        { q: 'Can I add the finals?', a: 'Yes. Tickets to the women’s and men’s finals on 30 and 31 January are available as add-ons.' },
+      ],
+      signoff: 'See you at Rod Laver. Kemal',
+    },
+    id: {
+      slug: 'biaya-nonton-australian-open-2027',
+      category: 'Panduan harga · Tenis',
+      short: 'Biaya Australian Open 2027',
+      title: 'Nonton Australian Open 2027 dari Indonesia: berangkat sendiri atau ikut trip?',
+      seoTitle: 'Biaya Nonton Australian Open 2027 dari Indonesia: Sendiri vs Ikut Trip | Kemal Sports',
+      description:
+        'Berapa biaya asli nonton semifinal Australian Open 2027 di Rod Laver Arena dari Jakarta? Pesawat, tiket, hotel dan transfer kami hitung satu per satu: sekitar Rp 42,3 juta kalau sendiri vs Rp 36,9 juta ikut trip Kemal Sports × TLN.',
+      dek: 'Semifinal putri 28 Januari, semifinal putra 29 Januari, Rod Laver Arena. Kita hitung biayanya satu per satu, biar kamu yang nilai.',
+      imageAlt: 'Ilustrasi: arena tenis penuh penonton di malam hari dengan lapangan biru yang terang dan pemandangan kota Melbourne di belakangnya',
+      caption: 'Malam semifinal di Rod Laver Arena. Ilustrasi.',
+      answer:
+        'Nonton dua semifinal tunggal Australian Open 2027 dari Jakarta kira-kira <strong>Rp 42.300.000 per orang</strong> kalau pesawat, tiket, hotel dan transfer kamu pesan sendiri. Trip Kemal Sports × Traveling Luar Negeri <strong>Rp 36.900.000 per orang</strong> untuk hal yang sama plus tour leader, jadi kamu hemat sekitar <strong>Rp 5.400.000</strong>. Visa Australia tidak termasuk di kedua opsi.',
+      body: `
+<p>Setiap Januari pasti ada yang tanya hal yang sama: lebih murah nggak sih kalau berangkat sendiri ke Australian Open? Pertanyaan yang wajar. Jadi kami hitung beneran, item per item, pakai harga asli 2026.</p>
+
+<h2>Opsi 1: berangkat sendiri</h2>
+<p>Ini biaya trip yang sama kalau semuanya kamu pesan sendiri: Garuda PP, tiket dua semifinal dan lima malam di Melbourne.</p>
+<div class="cost-table" role="region" aria-label="Biaya berangkat sendiri" tabindex="0">
+<table>
+  <thead><tr><th scope="col">Item</th><th scope="col">Estimasi per orang</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Pesawat Garuda PP<small>Jakarta – Melbourne, musim AO</small></th><td>± Rp 14.000.000</td></tr>
+    <tr><th scope="row">Tiket semifinal putri + putra<small>Harga resmi 2026: A$339 + A$569, kalau kebagian</small></th><td>± Rp 10.900.000</td></tr>
+    <tr><th scope="row">Hotel 5 malam<small>Kamar sendiri, rata-rata A$262/malam</small></th><td>± Rp 15.700.000</td></tr>
+    <tr><th scope="row">Transfer bandara PP<small>Taksi / ride-hailing ±A$140</small></th><td>± Rp 1.700.000</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Total</th><td>± Rp 42.300.000</td></tr></tfoot>
+</table>
+</div>
+<p class="cost-note">Estimasi per orang, kurs ±Rp 12.000/AUD. Tiket AO: harga resmi 2026, kursi termurah. Hotel: rata-rata tarif hotel Melbourne Januari 2026. Visa Australia tidak termasuk di kedua opsi.</p>
+
+<h2>Opsi 2: ikut trip Kemal Sports × TLN</h2>
+<p>Satu harga, semua beres: <strong>Rp 36.900.000 per orang</strong>. Sudah termasuk:</p>
+<ul>
+  <li>Pesawat Garuda Indonesia PP (full-service)</li>
+  <li>Akomodasi selama di Melbourne</li>
+  <li>Transfer bandara pakai mobil</li>
+  <li>Tiket semifinal putri <strong>dan</strong> putra, Rod Laver Arena</li>
+  <li>Tour leader dari berangkat sampai pulang</li>
+</ul>
+
+<h2>Head to head</h2>
+<div class="cost-table" role="region" aria-label="Berangkat sendiri vs ikut trip" tabindex="0">
+<table>
+  <thead><tr><th scope="col">Opsi</th><th scope="col">Per orang</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Berangkat sendiri</th><td>± Rp 42.300.000</td></tr>
+    <tr><th scope="row">Ikut trip</th><td>Rp 36.900.000</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Kamu hemat sekitar</th><td>Rp 5.400.000</td></tr></tfoot>
+</table>
+</div>
+<p>Dan itu belum ngitung capeknya ngurus sendiri.</p>
+
+<h2>Yang gak masuk kalkulator</h2>
+<ul>
+  <li><strong>Tiket semifinal itu rebutan.</strong> Kursi Rod Laver di babak akhir cepat habis. Telat sedikit, sisanya di resale dengan harga jauh di atas harga resmi.</li>
+  <li><strong>4 booking jadi 1 chat.</strong> Pesawat, hotel, tiket, transfer: gak perlu war dan ngatur sendiri satu-satu.</li>
+  <li><strong>Ada tour leader.</strong> Didampingi dari Jakarta sampai pulang. Bingung di Melbourne? Ada yang ngurus.</li>
+  <li><strong>Nonton bareng Adryan &amp; Nessa.</strong> Bukan cuma nonton tenis, tapi pengalaman bareng satu rombongan.</li>
+</ul>
+
+<h2>Itinerary, 26 Januari – 1 Februari 2027</h2>
+<ul>
+  <li><strong>Selasa, 26 Jan:</strong> Jakarta → Melbourne, Garuda via Denpasar, tiba pagi berikutnya.</li>
+  <li><strong>Rabu, 27 Jan:</strong> Free time, explore Melbourne sesukamu.</li>
+  <li><strong>Kamis, 28 Jan:</strong> Semifinal putri di Rod Laver Arena (tiket termasuk).</li>
+  <li><strong>Jumat, 29 Jan:</strong> Semifinal putra di Rod Laver Arena (tiket termasuk).</li>
+  <li><strong>Sabtu–Minggu, 30–31 Jan:</strong> Final putri &amp; putra, opsional dengan tiket add-on.</li>
+  <li><strong>Senin, 1 Feb:</strong> Melbourne → Jakarta, Garuda langsung, tiba sore.</li>
+</ul>
+<p>Kuota terbatas. Kalau mau ikut, langsung WhatsApp Avi dan kursimu kami amankan.</p>
+`,
+      trip: {
+        comp: 'Australian Open · Tenis Grand Slam',
+        date: '26 Jan – 1 Feb 2027',
+        name: 'Australian Open 2027: Semifinal',
+        venue: 'Rod Laver Arena, Melbourne',
+        price: 'Rp 36.900.000 per orang',
+        wa: 'Halo Avi, saya mau booking trip semifinal Australian Open 2027 (26 Jan – 1 Feb 2027).',
+      },
+      faq: [
+        { q: 'Berapa biaya nonton Australian Open 2027 dari Indonesia?', a: 'Kalau pesawat, tiket dua semifinal, hotel lima malam dan transfer bandara dipesan sendiri, sekitar Rp 42.300.000 per orang. Trip semifinal Kemal Sports × TLN Rp 36.900.000 per orang.' },
+        { q: 'Kapan semifinal Australian Open 2027?', a: 'Semifinal tunggal putri hari Kamis, 28 Januari 2027 dan semifinal putra hari Jumat, 29 Januari 2027, keduanya di Rod Laver Arena, Melbourne.' },
+        { q: 'Apa saja yang termasuk di trip?', a: 'Pesawat Garuda Indonesia PP, akomodasi, transfer bandara pakai mobil, tiket standar dua semifinal dan tour leader. Tiket final tersedia sebagai add-on.' },
+        { q: 'Apakah visa Australia sudah termasuk?', a: 'Belum. Pemegang paspor Indonesia butuh visa Australia, dan biayanya tidak termasuk di kedua opsi. Pengurusannya kami bantu.' },
+        { q: 'Bisa tambah tiket final?', a: 'Bisa. Tiket final putri dan putra tanggal 30 dan 31 Januari tersedia sebagai add-on.' },
+      ],
+      signoff: 'Sampai ketemu di Rod Laver. Kemal',
+    },
+  },
+
+  {
     key: 'como-psg',
     published: '2026-11-27',
     updated: '2026-11-27',

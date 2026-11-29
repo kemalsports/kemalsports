@@ -176,6 +176,8 @@ section{padding:96px 0;scroll-margin-top:72px}
 .tk-body{padding:26px 28px;display:flex;flex-direction:column;gap:14px;border-right:2.5px dashed var(--ink)}
 .tk-body h3{font-size:clamp(36px,4.4vw,52px)}
 .tk-body .venue{font-weight:600}
+.tk-body .tk-read a{color:var(--pink-deep);font-weight:700;text-underline-offset:3px}
+.tk-body .tk-read a::after{content:" →"}
 .tk-body ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .tk-body li{font-size:14px;font-weight:600;border:1.5px solid var(--ink);padding:4px 10px;border-radius:99px}
 .tk-side{padding:26px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:var(--paper-2)}

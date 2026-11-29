@@ -49,6 +49,16 @@
 .post-body ul,.post-body ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
 .post-body a{color:var(--pink-deep);font-weight:600;text-underline-offset:3px}
 .post-body strong{font-weight:700}
+.cost-table{overflow-x:auto;border:2.5px solid var(--ink)}
+.cost-table table{width:100%;border-collapse:collapse;font-size:17px}
+.cost-table th,.cost-table td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1.5px solid var(--line)}
+.cost-table thead th{font-family:var(--display);font-size:14px;letter-spacing:1.5px;text-transform:uppercase;background:var(--ink);color:#fff;border-bottom:0}
+.cost-table tbody th{font-weight:700}
+.cost-table small{display:block;font-weight:400;font-size:15px;color:var(--ink-2);margin-top:2px}
+.cost-table td{text-align:right;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.cost-table thead th:last-child{text-align:right}
+.cost-table tfoot th,.cost-table tfoot td{font-family:var(--display);font-size:22px;border-bottom:0;background:var(--pink);color:var(--ink)}
+.cost-note{font-size:15px;color:var(--ink-2)}
 
 .answer{background:var(--ink);color:#fff;padding:28px 28px 30px;border:2.5px solid var(--ink);box-shadow:8px 8px 0 var(--pink);display:flex;flex-direction:column;gap:12px}
 .answer p:not(.eyebrow){font-size:19px;line-height:1.6;color:#fff;max-width:none}
