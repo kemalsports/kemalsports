@@ -272,7 +272,7 @@ ${c.body.trim()}
         <p class="eyebrow">${esc(c.trip.comp)} · ${esc(c.trip.date)}</p>
         <h3>${esc(c.trip.name)}</h3>
         <p>${esc(c.trip.venue)}</p>
-        <p class="stub-price">${esc(c.trip.price || t.past)}</p>
+        <p class="stub-price">${esc(c.trip.price || c.trip.note || t.past)}</p>
       </div>
       <div class="stub-ctas">
         <a class="btn btn-pink" href="${wa(c.trip.wa)}">${ctaLabel}</a>

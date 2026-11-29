@@ -41,6 +41,9 @@
 .post-hero{margin:0 auto;max-width:1100px;padding:0 24px}
 .post-hero img{width:100%;height:auto;aspect-ratio:3/2;max-height:620px;object-fit:cover;border:2.5px solid var(--ink)}
 .post-hero figcaption{font-size:14px;color:var(--ink-2);margin-top:10px}
+.post-fig{margin:0;max-width:480px}
+.post-fig img{display:block;width:100%;height:auto;border:2.5px solid var(--ink)}
+.post-fig figcaption{font-size:14px;color:var(--ink-2);margin-top:10px}
 
 .post-body{padding:48px 0 32px;display:flex;flex-direction:column;gap:22px;font-size:18px;line-height:1.65}
 .post-body h2{font-size:clamp(32px,4.6vw,46px);margin-top:28px}
