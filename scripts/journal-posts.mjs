@@ -9,7 +9,7 @@ export const posts = [
     key: 'scam-warning',
     published: '2026-11-29',
     updated: '2026-11-29',
-    image: { src: '/img/journal-scam-stadium.jpg', width: 1200, height: 800 },
+    image: { src: '/img/journal-scam-hero.jpg', width: 1200, height: 800 },
     en: {
       slug: 'fake-kemal-sports-accounts-scam-warning',
       category: 'Official announcement · Scam alert',
@@ -19,8 +19,8 @@ export const posts = [
       description:
         'Fake accounts such as @kemalsporttravel are copying Kemal Sports’ name, logo and trip posters to take transfers. Here are our only official accounts, the one booking number, four checks before you pay and what to do if you already transferred.',
       dek: 'Fake accounts are using our name, logo and posters to take people’s money. Read this before you transfer anything.',
-      imageAlt: 'A floodlit football stadium at night, seen from the top of the stands',
-      caption: 'Official announcement from Kemal Sports, November 2026.',
+      imageAlt: 'Illustration: hands holding a phone at night, showing a chat message demanding an urgent bank transfer with a red warning sign over it',
+      caption: 'Official announcement from Kemal Sports, November 2026. Illustration.',
       answer:
         'The Instagram account <strong>@kemalsporttravel</strong> and its WhatsApp number are <strong>not Kemal Sports</strong>. Our only official accounts are <strong>@kemalsports</strong> and <strong>@kemalpalevi</strong>, our only website is <strong>www.kemalsports.com</strong>, and trips are booked only through WhatsApp <strong>+62 819-1818-1840 (Avi)</strong>. If anyone else asks you to transfer money, do not pay.',
       body: `
@@ -110,8 +110,8 @@ export const posts = [
       description:
         'Akun palsu seperti @kemalsporttravel memakai nama, logo dan poster trip Kemal Sports untuk minta transfer. Ini daftar akun resmi kami, satu-satunya nomor booking, 4 hal yang wajib dicek sebelum bayar, dan yang harus dilakukan kalau sudah terlanjur transfer.',
       dek: 'Akun palsu pakai nama, logo dan poster kami buat nipu. Baca sampai habis sebelum transfer apa pun.',
-      imageAlt: 'Stadion sepak bola yang terang lampu di malam hari, dilihat dari tribun atas',
-      caption: 'Pengumuman resmi Kemal Sports, November 2026.',
+      imageAlt: 'Ilustrasi: tangan memegang HP di malam hari, menampilkan chat yang minta transfer bank segera dengan tanda peringatan merah',
+      caption: 'Pengumuman resmi Kemal Sports, November 2026. Ilustrasi.',
       answer:
         'Akun Instagram <strong>@kemalsporttravel</strong> dan nomor WhatsApp-nya <strong>bukan Kemal Sports</strong>. Akun resmi kami cuma <strong>@kemalsports</strong> dan <strong>@kemalpalevi</strong>, website resmi cuma <strong>www.kemalsports.com</strong>, dan booking trip cuma lewat WhatsApp <strong>+62 819-1818-1840 (Avi)</strong>. Kalau ada pihak lain yang minta transfer, jangan bayar.',
       body: `
