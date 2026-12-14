@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://kemalsports.com/</loc>
     <lastmod>2026-11-29</lastmod>
@@ -175,5 +175,23 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/f1-2027"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/f1-2027"/>
     <image:image><image:loc>https://kemalsports.com/img/f1.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kemalsports.com/journal/inter-vs-milan-14-february-2027-derby-video</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/inter-vs-milan-14-february-2027-derby-video"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/inter-vs-milan-14-februari-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/inter-vs-milan-14-february-2027-derby-video"/>
+    <image:image><image:loc>https://kemalsports.com/img/journal-derby-video-og.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://kemalsports.com/img/journal-derby-video-poster.jpg</video:thumbnail_loc><video:title>Derby della Madonnina 2027: Inter vs AC Milan at San Siro</video:title><video:description>A 55-second Kemal Sports reel on the Milan derby of 14 February 2027 at San Siro.</video:description><video:content_loc>https://kemalsports.com/video/derby-milano-2027-reels.mp4</video:content_loc><video:duration>55</video:duration><video:publication_date>2026-12-14</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://kemalsports.com/id/jurnal/inter-vs-milan-14-februari-2027</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/inter-vs-milan-14-february-2027-derby-video"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/inter-vs-milan-14-februari-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/inter-vs-milan-14-february-2027-derby-video"/>
+    <image:image><image:loc>https://kemalsports.com/img/journal-derby-video-og.jpg</image:loc></image:image>
+    <video:video><video:thumbnail_loc>https://kemalsports.com/img/journal-derby-video-poster.jpg</video:thumbnail_loc><video:title>Derby della Madonnina 2027: Inter vs AC Milan at San Siro</video:title><video:description>A 55-second Kemal Sports reel on the Milan derby of 14 February 2027 at San Siro.</video:description><video:content_loc>https://kemalsports.com/video/derby-milano-2027-reels.mp4</video:content_loc><video:duration>55</video:duration><video:publication_date>2026-12-14</video:publication_date></video:video>
   </url>
 </urlset>
