@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://kemalsports.com/journal</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://kemalsports.com/id/jurnal</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal"/>
@@ -211,5 +211,21 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/australian-open-2027-schedule-semifinal-dates-wib"/>
     <image:image><image:loc>https://kemalsports.com/img/journal-ao2027-og.jpg</image:loc></image:image>
     <video:video><video:thumbnail_loc>https://kemalsports.com/img/journal-ao2027-poster.jpg</video:thumbnail_loc><video:title>Australian Open 2027 at Melbourne Park | Kemal Sports</video:title><video:description>Short film on the Australian Open 2027 semifinals at Melbourne Park and the Kemal Sports trip from Jakarta.</video:description><video:content_loc>https://kemalsports.com/video/ao2027-melbourne.mp4</video:content_loc><video:duration>66</video:duration><video:publication_date>2026-12-15</video:publication_date></video:video>
+  </url>
+  <url>
+    <loc>https://kemalsports.com/journal/f1-japanese-grand-prix-2027-suzuka-schedule-wib</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/f1-japanese-grand-prix-2027-suzuka-schedule-wib"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/jadwal-f1-suzuka-2027-gp-jepang-wib"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/f1-japanese-grand-prix-2027-suzuka-schedule-wib"/>
+    <image:image><image:loc>https://kemalsports.com/img/journal-suzuka2027-og.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kemalsports.com/id/jurnal/jadwal-f1-suzuka-2027-gp-jepang-wib</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/f1-japanese-grand-prix-2027-suzuka-schedule-wib"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/jadwal-f1-suzuka-2027-gp-jepang-wib"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/f1-japanese-grand-prix-2027-suzuka-schedule-wib"/>
+    <image:image><image:loc>https://kemalsports.com/img/journal-suzuka2027-og.jpg</image:loc></image:image>
   </url>
 </urlset>
