@@ -39,7 +39,7 @@ const nextConfig = {
               "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
               "font-src 'self' https://fonts.gstatic.com",
               "img-src 'self' data: https:",
-              "media-src 'self'",
+              "media-src 'self' https://hebbkx1anhila5yf.public.blob.vercel-storage.com",
               "connect-src 'self'",
               "object-src 'none'",
               "base-uri 'self'",
