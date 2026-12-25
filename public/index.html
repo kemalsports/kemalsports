@@ -1575,8 +1575,14 @@ footer small{font-size:14px}
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
+<style>
+.lang-nudge{display:none;background:#EE7DAC;color:#111114;font:600 14px/1.45 system-ui,-apple-system,sans-serif;text-align:center;padding:10px 42px;position:relative}
+.lang-nudge a{color:#111114;text-decoration:underline;font-weight:800}
+.lang-nudge button{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;font-size:20px;line-height:1;cursor:pointer;color:#111114;padding:6px 10px}
+</style>
 </head>
 <body>
+<div class="lang-nudge" id="langNudge" role="region" aria-label="Language">Baca halaman ini dalam <a href="/id">Bahasa Indonesia &rarr;</a> <button type="button" aria-label="Tutup" onclick="this.parentNode.style.display='none';try{sessionStorage.setItem('langNudge','1')}catch(e){}">×</button></div>
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
@@ -1790,6 +1796,10 @@ footer small{font-size:14px}
           <p class="venue">Stadio San Siro, Milan</p>
           <p>One city, one stadium, two clubs. Choreographies on both curvas and a rivalry that splits Milan in half.</p>
           <ul><li>Pre-derby podcast special in Milan</li><li>San Siro tour &amp; the Duomo</li><li>Choreo, kick-off, final whistle</li></ul>
+          <a class="tk-video" href="/journal/inter-vs-milan-14-february-2027-derby-video#seat-preview" aria-label="See the San Siro seat preview for Inter vs AC Milan" style="display:inline-flex;align-items:center;gap:10px;margin-top:4px;text-decoration:none">
+            <img src="/img/journal-seat-preview-poster.jpg" alt="San Siro seat preview" width="1080" height="1920" loading="lazy" decoding="async" style="width:58px;height:103px;object-fit:cover;border-radius:8px;display:block;flex:none">
+            <span style="font-weight:600;line-height:1.3">&#9654; See your seat at San Siro<br><small style="font-weight:400;opacity:.75">plus the derby’s history video</small></span>
+          </a>
         </div>
         <div class="tk-side">
           <p class="price"><small>Starts from</small><b>Rp 39,000,000</b><span>per person</span></p>
@@ -2213,5 +2223,6 @@ footer small{font-size:14px}
   });
 })();
 </script>
+<script>(function(){try{if(sessionStorage.getItem('langNudge'))return}catch(e){}var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();if(l.indexOf('id')===0){var n=document.getElementById('langNudge');if(n)n.style.display='block'}})();</script>
 </body>
 </html>
