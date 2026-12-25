@@ -1575,8 +1575,14 @@ footer small{font-size:14px}
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
+<style>
+.lang-nudge{display:none;background:#EE7DAC;color:#111114;font:600 14px/1.45 system-ui,-apple-system,sans-serif;text-align:center;padding:10px 42px;position:relative}
+.lang-nudge a{color:#111114;text-decoration:underline;font-weight:800}
+.lang-nudge button{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;font-size:20px;line-height:1;cursor:pointer;color:#111114;padding:6px 10px}
+</style>
 </head>
 <body>
+<div class="lang-nudge" id="langNudge" role="region" aria-label="Language">View this page in <a href="/">English &rarr;</a> <button type="button" aria-label="Tutup" onclick="this.parentNode.style.display='none';try{sessionStorage.setItem('langNudge','1')}catch(e){}">×</button></div>
 
 <nav class="nav" aria-label="Utama">
   <div class="wrap">
@@ -1790,6 +1796,10 @@ footer small{font-size:14px}
           <p class="venue">Stadio San Siro, Milan</p>
           <p>Satu kota, satu stadion, dua klub. Koreografi di kedua curva dan rivalitas yang membelah Milan jadi dua.</p>
           <ul><li>Podcast spesial jelang derby di Milan</li><li>Tur San Siro &amp; Duomo</li><li>Koreo, kick-off, peluit akhir</li></ul>
+          <a class="tk-video" href="/id/jurnal/inter-vs-milan-14-februari-2027#seat-preview" aria-label="Lihat preview kursi San Siro untuk Inter vs AC Milan" style="display:inline-flex;align-items:center;gap:10px;margin-top:4px;text-decoration:none">
+            <img src="/img/journal-seat-preview-poster.jpg" alt="Preview kursi San Siro" width="1080" height="1920" loading="lazy" decoding="async" style="width:58px;height:103px;object-fit:cover;border-radius:8px;display:block;flex:none">
+            <span style="font-weight:600;line-height:1.3">&#9654; Lihat dulu kursimu di San Siro<br><small style="font-weight:400;opacity:.75">plus video sejarah derbynya</small></span>
+          </a>
         </div>
         <div class="tk-side">
           <p class="price"><small>Mulai dari</small><b>Rp 39,000,000</b><span>per orang</span></p>
@@ -2213,5 +2223,6 @@ footer small{font-size:14px}
   });
 })();
 </script>
+<script>(function(){try{if(sessionStorage.getItem('langNudge'))return}catch(e){}var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();if(l.indexOf('en')===0){var n=document.getElementById('langNudge');if(n)n.style.display='block'}})();</script>
 </body>
 </html>
