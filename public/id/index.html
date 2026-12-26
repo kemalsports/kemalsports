@@ -1583,6 +1583,7 @@ footer small{font-size:14px}
 </head>
 <body>
 <div class="lang-nudge" id="langNudge" role="region" aria-label="Language">View this page in <a href="/">English &rarr;</a> <button type="button" aria-label="Tutup" onclick="this.parentNode.style.display='none';try{sessionStorage.setItem('langNudge','1')}catch(e){}">×</button></div>
+<script>(function(){try{if(sessionStorage.getItem('langNudge'))return}catch(e){}var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();if(l.indexOf('en')===0){var n=document.getElementById('langNudge');if(n)n.style.display='block'}})();</script>
 
 <nav class="nav" aria-label="Utama">
   <div class="wrap">
@@ -1727,23 +1728,23 @@ footer small{font-size:14px}
         <figcaption><b>Garasi Ferrari · F1</b><span>Akses pit lane di akhir pekan balapan malam F1</span></figcaption>
       </figure>
       <figure class="tile gb">
-        <img src="../img/trip-monza.jpg" alt="Fans Kemal Sports membentangkan bendera Merah Putih di Grand Prix Italia, Monza" width="750" height="1000" decoding="async" style="object-position:center 70%">
+        <img loading="lazy" src="../img/trip-monza.jpg" alt="Fans Kemal Sports membentangkan bendera Merah Putih di Grand Prix Italia, Monza" width="750" height="1000" decoding="async" style="object-position:center 70%">
         <figcaption><b>GP Italia · Monza</b><span>Merah Putih di pinggir sirkuit</span></figcaption>
       </figure>
       <figure class="tile gc">
-        <img src="../img/trip-singapore.jpg" alt="Kemal Palevi dan fans di Grand Prix Singapura pada malam hari" width="800" height="1000" decoding="async" style="object-position:center 65%">
+        <img loading="lazy" src="../img/trip-singapore.jpg" alt="Kemal Palevi dan fans di Grand Prix Singapura pada malam hari" width="800" height="1000" decoding="async" style="object-position:center 65%">
         <figcaption><b>GP Singapura</b><span>Marina Bay, malam balapan</span></figcaption>
       </figure>
       <figure class="tile gd">
-        <img src="../img/trip-grandstand.jpg" alt="Rombongan Kemal Sports dengan bendera Merah Putih di tribun seberang gedung pit F1" width="800" height="1000" decoding="async" style="object-position:center 75%">
+        <img loading="lazy" src="../img/trip-grandstand.jpg" alt="Rombongan Kemal Sports dengan bendera Merah Putih di tribun seberang gedung pit F1" width="800" height="1000" decoding="async" style="object-position:center 75%">
         <figcaption><b>Tribun utama · F1</b><span>Tepat di seberang pit lane</span></figcaption>
       </figure>
       <figure class="tile ge">
-        <img src="../img/trip-airport.jpg" alt="Kemal Palevi dan peserta trip di bandara saat hari keberangkatan" width="1000" height="750" decoding="async" style="object-position:center 40%">
+        <img loading="lazy" src="../img/trip-airport.jpg" alt="Kemal Palevi dan peserta trip di bandara saat hari keberangkatan" width="1000" height="750" decoding="async" style="object-position:center 40%">
         <figcaption><b>Hari keberangkatan</b><span>Rombongan sudah check-in dan siap berangkat</span></figcaption>
       </figure>
       <figure class="tile gg">
-        <img src="../img/trip-dinner.jpg" alt="Kemal Palevi dan peserta trip berkaus tim F1 saat makan malam bareng" width="938" height="1000" decoding="async" style="object-position:30% 40%">
+        <img loading="lazy" src="../img/trip-dinner.jpg" alt="Kemal Palevi dan peserta trip berkaus tim F1 saat makan malam bareng" width="938" height="1000" decoding="async" style="object-position:30% 40%">
         <figcaption><b>Makan malam bareng</b><span>Merah Ferrari, selepas dari sirkuit</span></figcaption>
       </figure>
     </div>
@@ -1796,8 +1797,8 @@ footer small{font-size:14px}
           <p class="venue">Stadio San Siro, Milan</p>
           <p>Satu kota, satu stadion, dua klub. Koreografi di kedua curva dan rivalitas yang membelah Milan jadi dua.</p>
           <ul><li>Podcast spesial jelang derby di Milan</li><li>Tur San Siro &amp; Duomo</li><li>Koreo, kick-off, peluit akhir</li></ul>
-          <a class="tk-video" href="/id/jurnal/inter-vs-milan-14-februari-2027#seat-preview" aria-label="Lihat preview kursi San Siro untuk Inter vs AC Milan" style="display:inline-flex;align-items:center;gap:10px;margin-top:4px;text-decoration:none">
-            <img src="/img/journal-seat-preview-poster.jpg" alt="Preview kursi San Siro" width="1080" height="1920" loading="lazy" decoding="async" style="width:58px;height:103px;object-fit:cover;border-radius:8px;display:block;flex:none">
+          <a class="tk-video" href="/id/jurnal/inter-vs-milan-14-februari-2027#extra-derby-videos" aria-label="Lihat preview kursi San Siro untuk Inter vs AC Milan" style="display:inline-flex;align-items:center;gap:10px;margin-top:4px;text-decoration:none">
+            <img src="/img/journal-seat-preview-poster.jpg" alt="Preview kursi San Siro" width="232" height="412" loading="lazy" decoding="async" style="width:58px;height:103px;object-fit:cover;border-radius:8px;display:block;flex:none">
             <span style="font-weight:600;line-height:1.3">&#9654; Lihat dulu kursimu di San Siro<br><small style="font-weight:400;opacity:.75">plus video sejarah derbynya</small></span>
           </a>
         </div>
@@ -2223,6 +2224,5 @@ footer small{font-size:14px}
   });
 })();
 </script>
-<script>(function(){try{if(sessionStorage.getItem('langNudge'))return}catch(e){}var l=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();if(l.indexOf('en')===0){var n=document.getElementById('langNudge');if(n)n.style.display='block'}})();</script>
 </body>
 </html>
