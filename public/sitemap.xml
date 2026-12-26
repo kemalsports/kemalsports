@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://kemalsports.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://kemalsports.com/id</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://kemalsports.com/journal</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://kemalsports.com/id/jurnal</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal"/>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://kemalsports.com/journal/umrah-and-f1-saudi-arabian-grand-prix-2027-jeddah</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/umrah-and-f1-saudi-arabian-grand-prix-2027-jeddah"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/umroh-plus-f1-jeddah-2027"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/umrah-and-f1-saudi-arabian-grand-prix-2027-jeddah"/>
@@ -238,7 +238,7 @@
   </url>
   <url>
     <loc>https://kemalsports.com/id/jurnal/umroh-plus-f1-jeddah-2027</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/umrah-and-f1-saudi-arabian-grand-prix-2027-jeddah"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/umroh-plus-f1-jeddah-2027"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/umrah-and-f1-saudi-arabian-grand-prix-2027-jeddah"/>
@@ -275,5 +275,37 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/nonton-download-festival-2027-blink-182"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/download-festival-2027-trip-blink-182-donington"/>
     <image:image><image:loc>https://kemalsports.com/img/journal-download2027-og-id.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kemalsports.com/journal/f1-2027-calendar-full-schedule-wib</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/f1-2027-calendar-full-schedule-wib"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/kalender-f1-2027-lengkap-jadwal-wib"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/f1-2027-calendar-full-schedule-wib"/>
+    <image:image><image:loc>https://kemalsports.com/img/journal-shanghai2027-og.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kemalsports.com/id/jurnal/kalender-f1-2027-lengkap-jadwal-wib</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/f1-2027-calendar-full-schedule-wib"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/kalender-f1-2027-lengkap-jadwal-wib"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/f1-2027-calendar-full-schedule-wib"/>
+    <image:image><image:loc>https://kemalsports.com/img/journal-shanghai2027-og.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kemalsports.com/journal/serie-a-february-2027-fixtures-wib</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/serie-a-february-2027-fixtures-wib"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/jadwal-serie-a-februari-2027-wib"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/serie-a-february-2027-fixtures-wib"/>
+    <image:image><image:loc>https://kemalsports.com/img/journal-milan-derby.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kemalsports.com/id/jurnal/jadwal-serie-a-februari-2027-wib</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemalsports.com/journal/serie-a-february-2027-fixtures-wib"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kemalsports.com/id/jurnal/jadwal-serie-a-februari-2027-wib"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemalsports.com/journal/serie-a-february-2027-fixtures-wib"/>
+    <image:image><image:loc>https://kemalsports.com/img/journal-milan-derby.jpg</image:loc></image:image>
   </url>
 </urlset>
