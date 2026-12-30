@@ -95,3 +95,9 @@ aside.stub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 28px;a
 
 /* phones: keep article text off the screen edge */
 @media (max-width:808px){.j-wrap.post-head,.j-wrap.post-body{padding-left:24px;padding-right:24px}}
+
+/* trip box title and notes: dark text on the light background */
+aside.stub .stub-info h3{color:var(--ink)}
+.post-body .note{color:var(--ink-2)}
+/* review cards: size to their own text (Safari stretched height:100% over the content below) */
+.rv .rv-c{height:auto}

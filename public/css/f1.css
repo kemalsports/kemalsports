@@ -111,3 +111,6 @@
 .f1-card .f1-rows em{font-style:italic;font-family:var(--display);font-weight:800;font-size:17px}
 .f1-card .tk-side .btn+.btn{margin-top:-8px}
 @media (max-width:520px){.f1-card .f1-rows a{grid-template-columns:1fr auto}.f1-card .f1-rows span{grid-column:1 / -1;grid-row:2}}
+
+/* review cards: size to their own text (Safari stretched height:100%) */
+.rv .rv-c{height:auto}
