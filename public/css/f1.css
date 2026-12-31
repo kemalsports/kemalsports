@@ -114,3 +114,6 @@
 
 /* review cards: size to their own text (Safari stretched height:100%) */
 .rv .rv-c{height:auto}
+
+/* review rows with four cards: 2x2 on tablet and up */
+@media (min-width:761px){.rv.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
